@@ -1381,6 +1381,26 @@ img.img-missing {
   }
 }
 
+
+/* Force light mode across desktop and mobile browsers */
+:root,
+html,
+body {
+  color-scheme: only light;
+  forced-color-adjust: none;
+  background-color: #ffffff;
+  color: #3d4449;
+}
+
+/* Guarantee white backing behind transparent PNG diagrams and tables */
+.image img,
+.project-figure img,
+.project-split-media img,
+.pub-figure img,
+.gallery-photo-pane img {
+  background-color: #ffffff !important;
+}
+
 /* Slightly smaller author list text */
 .pub-authors {
   font-size: 0.76rem; /* Was 0.83rem */
