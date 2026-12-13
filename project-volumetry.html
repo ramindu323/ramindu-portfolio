@@ -1,0 +1,161 @@
+<!DOCTYPE HTML>
+<html lang="en">
+	<head>
+		<title>Optical 3D Laser Scanning for Localized Edema Volumetry | Ramindu Weniwelkola</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap" />
+		<!-- <link rel="stylesheet" href="assets/css/main.css" /> -->
+		<link rel="stylesheet" href="assets/css/custom.css" />
+	</head>
+	<body class="is-preload" data-page="project">
+
+		<div id="wrapper">
+
+			<!-- Main Content -->
+			<div id="main">
+				<div class="inner">
+
+					<!-- Project Content -->
+					<section>
+						<header class="main project-page-header">
+							<h1>Optical 3D Laser Scanning Framework for Localized Edema Volumetry</h1>
+							<div class="project-meta-strip">
+								<span class="meta-pill">Biomedical 3D Metrology</span>
+								<span class="meta-pill">Dual-Color Laser Triangulation</span>
+								<span class="meta-pill">Anatomically-Constrained ICP</span>
+								<span class="meta-pill">CoRE-CResT 2026</span>
+							</div>
+						</header>
+
+						<span class="image main">
+							<video autoplay loop muted playsinline style="width: 100%; height: auto; display: block; object-fit: cover; border-radius: 6px;">
+								<source src="vids/vid_hand_scanner.mp4" type="video/mp4">
+								Your browser does not support the video tag.
+							</video>
+						</span>
+
+						<p>Early detection of peripheral edema is clinically indicated by a circumferential limb increase exceeding 2 cm, corresponding to a 3.0 to 5.0 mm radial soft-tissue expansion. While optoelectronic volumeters such as the Perometer achieve high accuracy, their cost and immobility restrict deployment in rural clinics and eldercare facilities. Conversely, low-cost optical scanners struggle with involuntary patient sway (positional noise), SLAM tracking failure on smooth edematous skin, and standard global Iterative Closest Point (ICP) registration, which minimizes overall surface distances and erases true volumetric swelling.</p>
+
+						<p>This project presents a fixed-camera, dual-color 3D laser scanning architecture paired with a rigid biomechanical jig and an Anatomically-Constrained ICP pipeline. By locking spatial registration exclusively onto invariant proximal and distal fiducial anchors, the framework decouples patient positional noise from true localized soft-tissue deformation and prevents algorithmic volume erasure.</p>
+
+						<!-- <div class="metrics-grid">
+							<div class="metric-box">
+								<div class="metric-value">650 nm &amp; 532 nm</div>
+								<div class="metric-label">Dual Class 3R/2 (&le;5 mW) sweeping line lasers with fixed RGB camera</div>
+							</div>
+							<div class="metric-box">
+								<div class="metric-value">280 mm Model</div>
+								<div class="metric-label">Parametric 3D forearm ground-truth benchmark</div>
+							</div>
+							<div class="metric-box">
+								<div class="metric-value">+5.0 mm / &gt;3.0 mm</div>
+								<div class="metric-label">Isolated radial edema (+3.14 cm circumference) via &gt;3.0 mm diagnostic threshold</div>
+							</div>
+						</div> -->
+
+						<hr class="major" />
+
+						<h2>System Architecture &amp; Biomechanical Fixturing</h2>
+
+						<div class="project-split">
+							<div class="project-split-text">
+								<p>An overhanging cantilever houses a stationary RGB camera flanked by two motorized sweeping line laser modules (<i>&theta;</i><sub>1</sub>, <i>&theta;</i><sub>2</sub>), eliminating camera motion and reliance on feature-based SLAM tracking. Operating within Class 3R/2 safety limits (&le;5 mW), the lasers project distinct red (650 nm) and green (532 nm) triangulation planes for simultaneous multi-angle capture without optical cross-talk, while visible structured light provides intuitive spatial feedback for elderly patients.</p>
+								<p style="margin-bottom: 0;">Because minor forearm pronation or supination artificially displaces muscles and mimics edema, the forearm rests on a rigid structural base equipped with a <strong>distal gripping joystick</strong> and <strong>proximal anchor blocks</strong> that secure the radiocarpal and olecranon joints for repeatable longitudinal posture.</p>
+							</div>
+							<div class="project-split-media">
+								<figure class="project-figure" style="margin-bottom: 0;">
+									<img src="images/volumetry/volumetry_setup.jpg" alt="Dual-Color Fixed-Camera 3D Laser Scanning System and Biomechanical Jig" />
+									<figcaption>Physical scanning architecture showing the fixed RGB camera, dual sweeping laser planes (<i>&theta;</i><sub>1</sub>, <i>&theta;</i><sub>2</sub>), distal gripping joystick, proximal anchor blocks, 2D sensor view, and reconstructed 3D point cloud.</figcaption>
+								</figure>
+							</div>
+						</div>
+
+						<hr class="major" />
+
+						<h2>Parametric Morphological Modeling</h2>
+
+						<div class="project-split">
+							<div class="project-split-media">
+								<figure class="project-figure" style="margin-bottom: 0;">
+									<img src="images/volumetry/edema_model.jpg" alt="280 mm Parametric 3D Forearm Model with Localized Radial Edema" />
+									<figcaption>Parametric 280 mm forearm model comparing the baseline mesh (blue) against a localized pathological swelling peaking at +5.0 mm radial expansion (+3.14 cm circumference, red).</figcaption>
+								</figure>
+							</div>
+							<div class="project-split-text">
+								<p>To validate the registration and localization pipeline under controlled ground-truth conditions, a parametric digital forearm model spanning 280 mm was constructed around a central skeletal axis. Localized pathological edema was introduced as a targeted radial soft-tissue expansion peaking at +5.0 mm (+3.14 cm local circumference increase).</p>
+								<p style="margin-bottom: 0;">The framework was evaluated across three comparative scan states: a baseline reference, a displaced control subjected to simulated positional noise, and the pathological edema model. Planned clinical trials will extend this validation from idealized CAD geometry to viscoelastic soft-tissue deformations.</p>
+							</div>
+						</div>
+
+						<hr class="major" />
+
+						<h2>Four-Phase Computational Processing Pipeline</h2>
+
+						<div class="project-split">
+							<div class="project-split-text">
+								<p>To bypass the volume-erasure pitfall of standard global surface registration, the point cloud workflow executes four sequential phases:</p>
+								<ol style="margin-bottom: 0.75rem;">
+									<li><strong>Data Acquisition &amp; RANSAC Segmentation:</strong> Captures baseline and follow-up point clouds and automatically removes the supporting table plane via Random Sample Consensus (RANSAC) filtering.</li>
+									<li><strong>Fiducial Anchor Isolation:</strong> Applies spatial thresholding to separate the invariant proximal and distal fiducial anchors (stabilized by the jig) from the deformable soft-tissue Region of Interest (ROI).</li>
+									<li><strong>Anatomically-Constrained ICP Alignment:</strong> Computes rigid ICP registration strictly on the invariant fiducial anchors, bypassing the deformed soft-tissue ROI to correct positional noise without absorbing true swelling.</li>
+									<li><strong>Distance Thresholding &amp; Diagnostic Output:</strong> Evaluates cloud-to-cloud Euclidean deviations against the baseline reference and flags deformations exceeding the 3.0 mm diagnostic threshold in red.</li>
+								</ol>
+								<p style="margin-bottom: 0;">On the parametric benchmark, the pipeline filtered simulated positional noise on the displaced control (true negative) while accurately isolating the +5.0 mm radial swelling on the pathological model (true positive).</p>
+							</div>
+							<div class="project-split-media">
+								<figure class="project-figure" style="margin-bottom: 0;">
+									<img src="images/volumetry/model_pipeline.jpg" alt="Four-Phase Computational Processing Pipeline for Localized Edema Volumetry" />
+									<figcaption>Four-phase processing pipeline comparing Displaced Control, Baseline Reference, and Pathological Model across RANSAC planar segmentation, fiducial anchor and ROI isolation, Anatomically-Constrained ICP, and &gt;3.0 mm deviation thresholding.</figcaption>
+								</figure>
+							</div>
+						</div>
+
+					</section>
+
+					<!-- Related Publications -->
+					<section id="related-publications">
+						<header class="major">
+							<h2>Related Publications</h2>
+						</header>
+
+						<div class="pub-list">
+
+							<article class="pub-card">
+								<div class="pub-figure">
+									<img src="images/publications/pub_edema.jpg" alt="Localized Edema Volumetry CoRE-CResT 2026 Figure" loading="lazy" />
+								</div>
+								<div class="pub-content">
+									<h3>An Accessible Optical 3D Laser Scanning System for Localized Edema Volumetry</h3>
+									<p class="pub-authors"><strong>K.T.R.J. Weniwelkola</strong> and Y.W.R. Amarasinghe</p>
+									<p class="pub-venue"><em>1st CoRE-CResT International Conference on Health Positivism</em>, Akita International University, Japan, Nov. 2026 <span class="pub-status-badge">Extended Abstract</span></p>
+									<p class="pub-takeaway">Presents the fixed-camera dual-laser optical design, rigid biomechanical forearm jig, and Anatomically-Constrained ICP validation on the 280 mm parametric model.</p>
+									<div class="pub-actions">
+										<a href="assets/docs/Papers/CoRE_CResT_2026_Edema_Volumetry.pdf" target="_blank" rel="noopener" class="button primary small" data-pdf-btn="true">View PDF</a>
+									</div>
+								</div>
+							</article>
+
+						</div>
+					</section>
+
+				</div>
+			</div>
+
+			<!-- Shared Left Sidebar (Populated centrally by assets/js/portfolio.js) -->
+			<div id="sidebar"></div>
+
+		</div>
+
+		<!-- Scripts -->
+		<!-- <script src="assets/js/jquery.min.js"></script>
+		<script src="assets/js/browser.min.js"></script>
+		<script src="assets/js/breakpoints.min.js"></script>
+		<script src="assets/js/util.js"></script> -->
+		<script src="assets/js/main.js"></script>
+		<script src="assets/js/portfolio.js"></script>
+
+	</body>
+</html>

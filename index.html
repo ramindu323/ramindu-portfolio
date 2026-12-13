@@ -1,272 +1,465 @@
 <!DOCTYPE HTML>
-<html>
+<html lang="en">
 	<head>
-		<title>K.T.R.J. Weniwelkola - Portfolio</title>
+		<title>Ramindu Weniwelkola | Robotics &amp; Mechatronics Portfolio</title>
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<link rel="stylesheet" href="assets/css/main.css" />
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap" />
+		<!-- <link rel="stylesheet" href="assets/css/main.css" /> -->
+		<link rel="stylesheet" href="assets/css/custom.css" />
 	</head>
-	<body class="is-preload">
+	<body class="is-preload" data-page="home">
 
 		<div id="wrapper">
 
-				<div id="main">
-						<div class="inner">
+			<!-- Main Content -->
+			<div id="main">
+				<div class="inner" id="top">
 
-							<section id="banner" style="padding: 3.5em 0 0em 0; border-bottom: solid 3px #f56a6a; margin-bottom: 0;">
-								<div class="content">
-									<header>
-										<h1 style="font-size: 2.5em; margin-bottom: 0.5em;">K.T.R.J. Weniwelkola</h1>
-									</header>
-									<p style="font-size: 1.2em; line-height: 1.6; margin-bottom: 0.0;">Mechanical Engineering graduate specializing in Mechatronic Systems Engineering, with research interests focusing on robotics, automation, intelligent control, and computer vision.</p>
-								</div>
-							</section>
-
-							<section id="projects" style="padding-top: 1em; border-top: none;">
+					<!-- Section 1: Projects -->
+					<section id="projects">
+						<div class="projects-intro-row">
+							<div class="projects-intro-copy">
 								<header class="major">
 									<h2>Projects</h2>
 								</header>
-								<div class="posts">
-									
-									<article id="interdum">
-										<a href="project-vorac.html" class="image">
-											<video src="vids/vorac_short_vid (1).mp4" autoplay loop muted playsinline style="width: 100%; height: auto; display: block; object-fit: cover;"></video>
-										</a>
-										<h3>Vision-based redundant robotic manipulator for accessing confined spaces</h3>
-										<p style="text-align: justify;">A 7-DOF redundant robotic manipulator designed to access confined spaces. It features a unique kinematic configuration using oblique swivel joints, an internal utility access path, and an RGB-D vision based feature extraction paired with PSO-based path planning algorithm.</p>
-										<ul class="actions">
-											<li><a href="project-vorac.html" class="button">More</a></li>
-										</ul>
-									</article>
-									
-									<article id="nulla">
-										<a href="project-laser.html" class="image">
-											<video src="vids/laser_scaner_vid_mod.mp4" autoplay loop muted playsinline style="width: 100%; height: auto; display: block; object-fit: cover;"></video>
-										</a>
-										<h3>Automated Multi-Pass 3D Laser Scanning System</h3>
-										<p style="text-align: justify;">An automated 3D laser scanning system built on a motorized rotational platform. It employs a novel closed-loop, five-parameter kinematic calibration framework powered by meta heuristic optimization to mathematically correct hardware misalignments and eliminate geometric distortions.</p>
-										<ul class="actions">
-											<li><a href="project-laser.html" class="button">More</a></li>
-										</ul>
-									</article>
-									
-									<article id="tempus">
-										<a href="project-5dof_arm.html" class="image">
-											<video src="vids/5_dof_arm_vid.mp4" autoplay loop muted playsinline style="width: 100%; height: auto; display: block; object-fit: cover;"></video>
-										</a>
-										<h3>Design and Development of Rail Mounted 5DOF Robot Arm for Storage Applications</h3>
-										<p style="text-align: justify;">A rail-mounted 5-DOF robotic manipulator developed for automated storage and retrieval applications. The system integrates a YOLOv8 computer vision pipeline for object detection, alongside a cloud-connected mobile app for real-time digital twin synchronization and teleoperation.</p>
-										<ul class="actions">
-											<li><a href="project-5dof_arm.html" class="button">More</a></li>
-										</ul>
-									</article>
-									
-									<article id="sedetiam">
-										<a href="project-5dof_arm.html" class="image">
-											<video src="vids/MEMS_vid.mp4" autoplay loop muted playsinline style="width: 100%; height: auto; display: block; object-fit: cover;"></video>
-										</a>
-										<h3>Design and Simulation of a MEMS Based platform for Microscope Sample Manipulation</h3>
-										<p style="text-align: justify;">Designed out-of-plane bimorph thermal actuators driven by differential thermal expansion. Conducted coupled electrical, thermal, and structural mechanics simulations and analysis in COMSOL Multiphysics.</p>
-										<!-- <ul class="actions">
-											<li><a href="#" class="button">More</a></li>
-										</ul> -->
-									</article>
-									
-									
-									
-									<article id="amet">
-										<a href="project-5dof_arm.html" class="image">
-											<video src="vids/plc_proj_vid1.mp4" autoplay loop muted playsinline style="width: 100%; height: auto; display: block; object-fit: cover;"></video>
-										</a>
-										<h3>Development of a Smart Factory Automation System</h3>
-										<p style="text-align: justify;">PLC-driven automation line featuring conveyors, stamping modules, and pneumatic stack magazines and transfer cylinders. Integrated optical sensors based order-specific routing and HMI diagnostics.</p>
-										<!-- <ul class="actions">
-											<li><a href="#" class="button">More</a></li>
-										</ul> -->
-									</article>
-
-									<article id="amet">
-										<a href="project-5dof_arm.html" class="image">
-											<video src="vids/robotics_vid.mp4" autoplay loop muted playsinline style="width: 100%; height: auto; display: block; object-fit: cover;"></video>
-										</a>
-										<h3>Development of an Autonomous Wheeled Robot with Path-Following and Sign Recognition Capabilities</h3>
-										<p style="text-align: justify;">Developed a differential-drive mobile robot featuring PID line following, ultrasonic obstacle avoidance, mobile app manual control, Raspberry Pi interfacing, and YOLOv8-n sign recognition.</p>
-										<!-- <ul class="actions">
-											<li><a href="#" class="button">More</a></li>
-										</ul> -->
-									</article>
-
-									<article id="feugiat">
-										<a href="#" class="image"><img src="images/weather_station.png" alt="" /></a>
-										<h3>Smart Environment Monitoring Station</h3>
-										<p style="text-align: justify;">Developed a ESP32-based meteorological station featuring custom-calibrated sensors and a closed-loop dual-axis solar tracker. Deployed real-time web dashboards via Blynk.</p>
-										<!-- <ul class="actions">
-											<li><a href="#" class="button">More</a></li>
-										</ul> -->
-									</article>
-									
-								</div>
-							</section>
-
-							<section id="publications">
-								<header class="major">
-									<h2>Publications</h2>
-								</header>
-							
-								<div style="display: flex; flex-direction: column; gap: 3em; margin-bottom: 3.5em;">
-									
-									<article style="display: flex; flex-wrap: wrap; align-items: center; gap: 2em; border-bottom: 1px solid #efefef; padding-bottom: 2em;">
-										<a href="#" class="image" style="flex: 1 1 45%; min-width: 300px; border-bottom: none;">
-											<img src="images/vorac_fig.jpg" alt="VORAC Concept and Vision" style="width: 100%; border-radius: 0.3em; box-shadow: 0 4px 8px rgba(0,0,0,0.05);" />
-										</a>
-										<div class="content" style="flex: 1 1 45%; min-width: 300px;">
-											<h3 style="line-height: 1.4; margin-bottom: 0.5em;"><a href="#">VORAC: Vision-guided Oblique Swivel Joint-based Redundant Robotic Manipulator for Accessing Confined Spaces</a></h3>
-											<p style="font-size: 0.9em; line-height: 1.6; margin-bottom: 0;">
-												<strong>K.T.R.J. Weniwelkola</strong>, Viranjan De Silva, Vidushan Jayawardhana, Ranjith Amarasinghe, Dumith Jayathilake, Charith Premachandra, U-Xuan Tan<br>
-												<em>IEEE International Conference on Automation Science and Engineering (CASE 2026)</em> — <strong style="color: #f56a6a;">Accepted</strong>
-											</p>
-										</div>
-									</article>
-							
-									<article style="display: flex; flex-wrap: wrap; align-items: center; gap: 2em; border-bottom: 1px solid #efefef; padding-bottom: 2em;">
-										<a href="#" class="image" style="flex: 1 1 45%; min-width: 300px; border-bottom: none;">
-											<img src="images/laser_fig.jpg" alt="Laser Scanner Kinematic Calibration" style="width: 100%; border-radius: 0.3em; box-shadow: 0 4px 8px rgba(0,0,0,0.05);" />
-										</a>
-										<div class="content" style="flex: 1 1 45%; min-width: 300px;">
-											<h3 style="line-height: 1.4; margin-bottom: 0.5em;"><a href="#">Five-Parameter Kinematic Calibration for Low-Cost Rotational 3D Scanners via Meta-Heuristic Optimization</a></h3>
-											<p style="font-size: 0.9em; line-height: 1.6; margin-bottom: 0;">
-												<strong>K.T.R.J. Weniwelkola</strong>, Viranjan De Silva, Kosala Gayan, Ranjith Amarasinghe, Dumith Jayathilake, Charith Premachandra<br>
-												<em>IEEE Moratuwa Engineering Research Conference (MERCon 2026)</em> — <strong style="color: #f56a6a;">Accepted</strong>
-											</p>
-										</div>
-									</article>
-							
-									<article style="display: flex; flex-wrap: wrap; align-items: center; gap: 2em; border-bottom: 1px solid #efefef; padding-bottom: 2em;">
-										<a href="#" class="image" style="flex: 1 1 45%; min-width: 300px; border-bottom: none;">
-											<img src="images/vision_fig.jpg" alt="PSO Pipeline Shape Reconstruction" style="width: 100%; border-radius: 0.3em; box-shadow: 0 4px 8px rgba(0,0,0,0.05);" />
-										</a>
-										<div class="content" style="flex: 1 1 45%; min-width: 300px;">
-											<h3 style="line-height: 1.4; margin-bottom: 0.5em;"><a href="#">Particle Swarm Optimization-based Shape Reconstruction of Pipelines using 3D Point Clouds</a></h3>
-											<p style="font-size: 0.9em; line-height: 1.6; margin-bottom: 0;">
-												Viranjan De Silva, <strong>K.T.R.J. Weniwelkola</strong>, Vidushan Jayawardhana, Ranjith Amarasinghe, Dumith Jayathilake, Charith Premachandra<br>
-												<em>IEEE Moratuwa Engineering Research Conference (MERCon 2026)</em> — <strong style="color: #f56a6a;">Accepted</strong>
-											</p>
-										</div>
-									</article>
-							
-								</div>
-							
-								<!-- <h3 style="margin-bottom: 1.5em; color: #7f888f; font-size: 1.1em; text-transform: uppercase; letter-spacing: 0.05em;">Extended Abstracts</h3> -->
-								<div class="features">
-									
-									<article>
-										<span class="icon solid fa-book"></span>
-										<div class="content">
-											<h3 style="line-height: 1.4; margin-bottom: 0.5em;"><a href="#">Optimal Gear Train Design for Compact Hollow Rotary Actuators</a></h3>
-											<p style="font-size: 0.9em; line-height: 1.6;">
-												<strong>K.T.R.J. Weniwelkola</strong>, Viranjan De Silva, Vidushan Jayawardhana, Ranjith Amarasinghe, Dumith Jayathilake<br>
-												<em>Mechanical Engineering Research Symposium (MERS 2025)</em> — <strong style="color: #f56a6a;">Accepted</strong>
-											</p>
-										</div>
-									</article>
-							
-									<article>
-										<span class="icon solid fa-book"></span>
-										<div class="content">
-											<h3 style="line-height: 1.4; margin-bottom: 0.5em;"><a href="#">Encoder-Only Regime-Aware Slip Characterization for Wheeled Robots via Inter-Wheel Disagreement</a></h3>
-											<p style="font-size: 0.9em; line-height: 1.6;">
-												A.L. Kulasekera, V.P.C. Dassanayake, D. Kumburage, N.T. Dharmasri, D.M.S.D. Dassanayaka, <strong>K.T.R.J. Weniwelkola</strong>, M.D.A. Thushan<br>
-												<em>Mechanical Engineering Research Symposium (MERS 2025)</em> — <strong style="color: #f56a6a;">Accepted</strong>
-											</p>
-										</div>
-									</article>
-							
-								</div>
-							</section>
-
-							<!-- <section>
-								<header class="major">
-									<h2>Erat lacinia</h2>
-								</header>
-								<div class="features">
-									<article>
-										<span class="icon fa-gem"></span>
-										<div class="content">
-											<h3>Portitor ullamcorper</h3>
-											<p>Aenean ornare velit lacus, ac varius enim lorem ullamcorper dolore. Proin aliquam facilisis ante interdum. Sed nulla amet lorem feugiat tempus aliquam.</p>
-										</div>
-									</article>
-									<article>
-										<span class="icon solid fa-paper-plane"></span>
-										<div class="content">
-											<h3>Sapien veroeros</h3>
-											<p>Aenean ornare velit lacus, ac varius enim lorem ullamcorper dolore. Proin aliquam facilisis ante interdum. Sed nulla amet lorem feugiat tempus aliquam.</p>
-										</div>
-									</article>
-									<article>
-										<span class="icon solid fa-rocket"></span>
-										<div class="content">
-											<h3>Quam lorem ipsum</h3>
-											<p>Aenean ornare velit lacus, ac varius enim lorem ullamcorper dolore. Proin aliquam facilisis ante interdum. Sed nulla amet lorem feugiat tempus aliquam.</p>
-										</div>
-									</article>
-									<article>
-										<span class="icon solid fa-signal"></span>
-										<div class="content">
-											<h3>Sed magna finibus</h3>
-											<p>Aenean ornare velit lacus, ac varius enim lorem ullamcorper dolore. Proin aliquam facilisis ante interdum. Sed nulla amet lorem feugiat tempus aliquam.</p>
-										</div>
-									</article>
-								</div>
-							</section> -->
-
+								<p>Research and engineering projects spanning redundant robotic manipulators, calibrated 3D laser triangulation scanning, vision-guided manipulation, and optical biomedical volumetry, built on mechanical design, kinematic modeling, and physical or simulation-based validation.</p>
+							</div>
+							<div class="projects-collage-wrap">
+								<img src="images/Picture2.jpg" alt="Research and Engineering Projects Overview Collage" />
+							</div>
 						</div>
-					</div>
 
-				<div id="sidebar">
-						<div class="inner">
+						<!-- Featured 4 Dedicated Project Cards -->
+						<div class="featured-projects-grid">
 
-							<section id="profile" style="text-align: center; padding: 0.5em 0 1em 0; margin-bottom: 1em; border-bottom: none;">
-								<img src="images/ME.jpeg" alt="Ramindu Weniwelkola" style="border-radius: 50%; width: 140px; height: 140px; object-fit: cover; display: block; margin: 0 auto 1.5em auto; border: 3px solid #f56a6a;" />
-								
-								<h2 style="font-size: 1.4em; margin-bottom: 0.2em; color: #3d4449;">K.T.R.J. Weniwelkola</h2>
-								<p style="font-size: 0.9em; line-height: 1.3; margin-bottom: 1em; font-weight: 600;">B.Sc. Eng (Hons) in Mechanical Engineering<br><span style="font-weight: 300; font-size: 0.9em;">Specialized in Mechatronics</span></p>
-								
-								<p style="font-size: 0.85em; line-height: 1.5; margin-bottom: 0em; text-align: left; border-bottom: 1px solid #efefef; padding-bottom: 1em;">
-									<strong>Email:</strong> raminduw@uom.lk<br>
-									<strong>Phone:</strong> (+94) 772322298
-								</p>
-							
-								<div style="text-align: left; padding-top: 0.5em;">
-									<h3 style="font-size: 0.85em; text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 0.8em; color: #7f888f;">Projects</h3>
-									<ul style="list-style: none; padding-left: 0; line-height: 1.4;">
-										<li style="margin-bottom: 0.5em;"><a href="#interdum" style="font-size: 0.9em; text-decoration: none; font-weight: 600; border-bottom: none;">• Vision-based redundant robotic manipulator for accessing confined spaces</a></li>
-										<li style="margin-bottom: 0.5em;"><a href="#nulla" style="font-size: 0.9em; text-decoration: none; font-weight: 600; border-bottom: none;">• Automated Multi-Pass 3D Laser Scanning System</a></li>
-										<li style="margin-bottom: 0.5em;"><a href="#tempus" style="font-size: 0.9em; text-decoration: none; font-weight: 600; border-bottom: none;">• Design and Development of Rail Mounted 5DOF Robot Arm for Storage</a></li>
-										<li style="margin-bottom: 0.5em;"><a href="#sedetiam" style="font-size: 0.9em; text-decoration: none; font-weight: 600; border-bottom: none;">• Design and Simulation of a MEMS Based platform for Microscope</a></li>
-										<li style="margin-bottom: 0.5em;"><a href="#amet" style="font-size: 0.9em; text-decoration: none; font-weight: 600; border-bottom: none;">• Development of a Smart Factory Automation System</a></li>
-										<li style="margin-bottom: 1.0em;"><a href="#amet" style="font-size: 0.9em; text-decoration: none; font-weight: 600; border-bottom: none;">• Autonomous Wheeled Robot with Path-Following and Sign Recognition Capabilities</a></li>
-										<li style="margin-bottom: 0.5em;"><a href="#feugiat" style="font-size: 0.9em; text-decoration: none; font-weight: 600; border-bottom: none;">• Smart Environment Monitoring Station</a></li>
-										
-										<li><a href="index.html#publications" style="font-size: 0.95em; text-decoration: none; font-weight: 700; border-bottom: none; color: #7f888f;">→ View Publications</a></li>
+							<article class="project-card" id="interdum">
+								<a href="project-vorac.html" class="project-card-media">
+									<video src="vids/vorac_short_vid (1).mp4" autoplay loop muted playsinline></video>
+								</a>
+								<div class="project-card-body">
+									<h3><a href="project-vorac.html">Vision-Based Redundant Robotic Manipulator for Accessing Confined Spaces (VORAC)</a></h3>
+									<p>A 7-DoF manipulator engineered for confined-space entry using alternating oblique swivel joints, CNC laser-cut compact hollow rotary actuators with an internal utility channel, Intel RealSense D435i RGB-D perception, and PSO-based path planning.</p>
+									<ul class="actions project-card-actions">
+										<li><a href="project-vorac.html" class="button small">View Project</a></li>
 									</ul>
 								</div>
-							</section>
+							</article>
 
-							<footer id="footer" style="margin-top: 0; padding-top: 0;">
-									<p class="copyright" style="margin-bottom: 0;">&copy; K.T.R.J. Weniwelkola. All rights reserved. Design: <a href="https://html5up.net">HTML5 UP</a>.</p>
-							</footer>
+							<article class="project-card" id="nulla">
+								<a href="project-laser.html" class="project-card-media">
+									<video src="vids/laser_scaner_vid_mod.mp4" autoplay loop muted playsinline></video>
+								</a>
+								<div class="project-card-body">
+									<h3><a href="project-laser.html">Automated Multi-Pass 3D Laser Scanning System</a></h3>
+									<p>A low-cost rotational 3D laser triangulation scanner combining a closed-loop five-parameter meta-heuristic kinematic calibration model with a 30-degree magnetically coupled multi-pass inclined scanning architecture to reduce occlusions using a single rotary actuator.</p>
+									<ul class="actions project-card-actions">
+										<li><a href="project-laser.html" class="button small">View Project</a></li>
+									</ul>
+								</div>
+							</article>
+
+							<article class="project-card" id="tempus">
+								<a href="project-5dof_arm.html" class="project-card-media">
+									<video src="vids/5_dof_arm_vid.mp4" autoplay loop muted playsinline></video>
+								</a>
+								<div class="project-card-body">
+									<h3><a href="project-5dof_arm.html">Rail-Mounted 5-DoF Robot Arm for Storage Applications</a></h3>
+									<p>A custom 5-DoF manipulator mounted on a motorized lead-screw linear rail with PSO-optimized link lengths, YOLOv8n-seg instance segmentation, homography-based 3D localization, Open3D digital twin visualization, and Firebase-synchronized Flet mobile teleoperation.</p>
+									<ul class="actions project-card-actions">
+										<li><a href="project-5dof_arm.html" class="button small">View Project</a></li>
+									</ul>
+								</div>
+							</article>
+
+							<article class="project-card" id="volumetry">
+								<a href="project-volumetry.html" class="project-card-media">
+									<video src="vids/hand_scanner_vid.mp4" autoplay loop muted playsinline></video>
+								</a>
+								<div class="project-card-body">
+									<h3><a href="project-volumetry.html">Optical 3D Laser Scanning Framework for Localized Edema Volumetry</a></h3>
+									<p>A fixed-camera dual-wavelength (650 nm and 532 nm) 3D laser scanning architecture paired with a rigid biomechanical forearm jig and an Anatomically-Constrained ICP pipeline, validated on a 280 mm parametric forearm model to isolate localized swelling without volume erasure.</p>
+									<ul class="actions project-card-actions">
+										<li><a href="project-volumetry.html" class="button small">View Project</a></li>
+									</ul>
+								</div>
+							</article>
 
 						</div>
-					</div>
 
+						<!-- Supplementary Projects -->
+						<h3 class="subsection-heading">Supplementary Projects</h3>
+						<div class="supplementary-grid">
+
+							<article class="supp-card" id="amet">
+								<div class="supp-card-media">
+									<video src="vids/plc_proj_vid1.mp4" autoplay loop muted playsinline></video>
+								</div>
+								<div class="supp-card-body">
+									<h4>Smart Factory Automation System</h4>
+									<p>PLC-driven automation line programmed in Ladder Logic featuring conveyors, stamping modules, pneumatic stack magazines, transfer cylinders, optical sensor-based order routing, and HMI diagnostics.</p>
+								</div>
+							</article>
+
+							<article class="supp-card" id="sedetiam">
+								<div class="supp-card-media">
+									<video src="vids/MEMS_vid.mp4" autoplay loop muted playsinline></video>
+								</div>
+								<div class="supp-card-body">
+									<h4>MEMS-Based Platform for Microscope Sample Manipulation</h4>
+									<p>Designed out-of-plane bimorph thermal actuators driven by differential thermal expansion and conducted coupled electrical, thermal, and structural mechanics FEA simulations in COMSOL Multiphysics.</p>
+								</div>
+							</article>
+
+							<article class="supp-card" id="feugiat">
+								<div class="supp-card-media">
+									<img src="images/weather_station.png" alt="Smart Environment Monitoring Station" />
+								</div>
+								<div class="supp-card-body">
+									<h4>Smart Environment Monitoring Station</h4>
+									<p>Developed an ESP32-based meteorological station featuring custom-calibrated sensors, a closed-loop dual-axis solar tracker, and real-time telemetry dashboards.</p>
+								</div>
+							</article>
+
+						</div>
+					</section>
+
+					<!-- Section 2: Publications -->
+					<section id="publications">
+						<header class="major">
+							<h2>Publications</h2>
+						</header>
+
+						<div class="pub-list">
+
+							<article class="pub-card">
+								<div class="pub-figure">
+									<img src="images/publications/pub_vorac.jpg" alt="VORAC IEEE CASE 2026 Overview Figure" loading="lazy" />
+								</div>
+								<div class="pub-content">
+									<h3>VORAC: Vision-Guided Oblique Swivel Joint-Based Redundant Robotic Manipulator for Accessing Confined Spaces</h3>
+									<p class="pub-authors"><strong>K.T.R.J. Weniwelkola</strong>, P.K.V. De Silva, N.V. Jayawardhana, Y.W.R. Amarasinghe, W.A.D.M. Jayathilaka, H.A.G.C. Premachandra, and U.-X. Tan</p>
+									<p class="pub-venue"><em>2026 IEEE 22nd International Conference on Automation Science and Engineering (CASE)</em>, Shenyang, China, Aug. 2026 <span class="pub-status-badge">Published</span></p>
+									<p class="pub-takeaway">Presents a 7-DoF oblique swivel joint manipulator with a 30 mm internal utility channel, RGB-D feature extraction, and PSO-based trajectory planning for confined-space navigation.</p>
+									<div class="pub-actions">
+										<a href="assets/docs/Papers/IEEE_CASE_2026_VORAC.pdf" target="_blank" rel="noopener" class="button primary small" data-pdf-btn="true">View PDF</a>
+										<a href="https://doi.org/10.1109/CASE69030.2026.11704324" target="_blank" rel="noopener" class="button small">Show Publication</a>
+									</div>
+								</div>
+							</article>
+
+							<article class="pub-card">
+								<div class="pub-figure">
+									<img src="images/publications/pub_calibration.jpg" alt="Five-Parameter Kinematic Calibration IEEE MERCon 2026 Figure" loading="lazy" />
+								</div>
+								<div class="pub-content">
+									<h3>Five-Parameter Kinematic Calibration for Low-Cost Rotational 3D Scanners via Meta-Heuristic Optimization</h3>
+									<p class="pub-authors"><strong>K.T.R.J. Weniwelkola</strong>, K.A.K. Gayan, P.K.V. De Silva, Y.W.R. Amarasinghe, W.A.D.M. Jayathilaka, and H.A.G.C. Premachandra</p>
+									<p class="pub-venue"><em>2026 Moratuwa Engineering Research Conference (MERCon)</em>, Moratuwa, Sri Lanka, Aug. 2026 <span class="pub-status-badge">Published</span></p>
+									<p class="pub-takeaway">Formulates a closed-loop five-parameter extrinsic calibration model optimized via PSO over sparse kinematic anchors to eliminate structural skew and coning distortions in rotational 3D scanners.</p>
+									<div class="pub-actions">
+										<a href="assets/docs/Papers/IEEE_MERCon_2026_Calibration.pdf" target="_blank" rel="noopener" class="button primary small" data-pdf-btn="true">View PDF</a>
+										<a href="https://doi.org/10.1109/MERCon71835.2026.11691391" target="_blank" rel="noopener" class="button small">Show Publication</a>
+									</div>
+								</div>
+							</article>
+
+							<article class="pub-card">
+								<div class="pub-figure">
+									<img src="images/publications/pub_pipe.jpg" alt="PSO Pipeline Shape Reconstruction IEEE MERCon 2026 Figure" loading="lazy" />
+								</div>
+								<div class="pub-content">
+									<h3>Particle Swarm Optimization-Based Shape Reconstruction of Pipelines Using 3D Point Clouds</h3>
+									<p class="pub-authors">P.K.V. De Silva, <strong>K.T.R.J. Weniwelkola</strong>, N.V. Jayawardhana, Y.W.R. Amarasinghe, W.A.D.M. Jayathilaka, and H.A.G.C. Premachandra</p>
+									<p class="pub-venue"><em>2026 Moratuwa Engineering Research Conference (MERCon)</em>, Moratuwa, Sri Lanka, Aug. 2026 <span class="pub-status-badge">Published</span></p>
+									<p class="pub-takeaway">Introduces a modular geometric primitive fitting pipeline using Particle Swarm Optimization to reconstruct curved tubular ducts from RGB-D point clouds with 1% to 2% MAPE.</p>
+									<div class="pub-actions">
+										<a href="assets/docs/Papers/IEEE_MERCon_2026_Pipeline.pdf" target="_blank" rel="noopener" class="button primary small" data-pdf-btn="true">View PDF</a>
+										<a href="https://doi.org/10.1109/MERCon71835.2026.11691385" target="_blank" rel="noopener" class="button small">Show Publication</a>
+									</div>
+								</div>
+							</article>
+
+							
+
+							<article class="pub-card">
+								<div class="pub-figure">
+									<img src="images/publications/pub_edema.jpg" alt="Localized Edema Volumetry CoRE-CResT 2026 Figure" loading="lazy" />
+								</div>
+								<div class="pub-content">
+									<h3>An Accessible Optical 3D Laser Scanning System for Localized Edema Volumetry</h3>
+									<p class="pub-authors"><strong>K.T.R.J. Weniwelkola</strong> and Y.W.R. Amarasinghe</p>
+									<p class="pub-venue"><em>1st CoRE-CResT International Conference on Health Positivism</em>, Akita International University, Japan, Nov. 2026 <span class="pub-status-badge">Extended Abstract</span></p>
+									<p class="pub-takeaway">Proposes a dual-laser triangulation scanner with a rigid biomechanical forearm jig and Anatomically-Constrained ICP to isolate localized peripheral swelling without alignment-induced volume erasure.</p>
+									<div class="pub-actions">
+										<a href="assets/docs/Papers/CoRE_CResT_2026_Edema_Volumetry.pdf" target="_blank" rel="noopener" class="button primary small" data-pdf-btn="true">View PDF</a>
+									</div>
+								</div>
+							</article>
+
+							<article class="pub-card">
+								<div class="pub-figure">
+									<img src="images/publications/pub_multipass.jpg" alt="Multi-Pass Inclined Scanning Architecture iMERS 2026 Figure" loading="lazy" />
+								</div>
+								<div class="pub-content">
+									<h3>Magnetically Coupled Multi-Pass Inclined Scanning Architecture for Minimizing Occlusions in Single-Axis 3D Laser Scanners</h3>
+									<p class="pub-authors"><strong>K.T.R.J. Weniwelkola</strong>, K.A.K. Gayan, Y.W.R. Amarasinghe, W.A.D.M. Jayathilaka, and H.A.G.C. Premachandra</p>
+									<p class="pub-venue"><em>International Mechanical Engineering Research Symposium (iMERS 2026)</em> <span class="pub-status-badge">Accepted</span></p>
+									<p class="pub-takeaway">Combines a 30-degree inclined mounting plate, four-position passive magnetic kinematic coupling, and constrained 6-DOF ICP to recover occluded surfaces using a single rotary actuator.</p>
+									<div class="pub-actions">
+										<a href="assets/docs/Papers/iMERS_2026_MultiPass_Scanner.pdf" target="_blank" rel="noopener" class="button primary small" data-pdf-btn="true">View PDF</a>
+									</div>
+								</div>
+							</article>
+
+							<article class="pub-card">
+								<div class="pub-figure">
+									<img src="images/publications/pub_gear.jpg" alt="Optimal Gear Train Design MERS 2025 Figure" loading="lazy" />
+								</div>
+								<div class="pub-content">
+									<h3>Optimal Gear Train Design for Compact Hollow Rotary Actuators</h3>
+									<p class="pub-authors"><strong>K.T.R.J. Weniwelkola</strong>, P.K.V. De Silva, N.V. Jayawardhana, Y.W.R. Amarasinghe, and W.A.D.M. Jayathilaka</p>
+									<p class="pub-venue"><em>Mechanical Engineering Research Symposium (MERS 2025)</em>, University of Moratuwa, Jan. 2026 <span class="pub-status-badge">Extended Abstract</span></p>
+									<p class="pub-takeaway">Optimizes gear train and thin-section bearing geometry for compact hollow rotary actuators to meet joint torque demands while maintaining an unobstructed internal cable and tool channel.</p>
+									<div class="pub-actions">
+										<a href="assets/docs/Papers/MERS_2025_Hollow_Actuators.pdf" target="_blank" rel="noopener" class="button primary small" data-pdf-btn="true">View PDF</a>
+									</div>
+								</div>
+							</article>
+
+						</div>
+					</section>
+
+					<!-- Section 3: Experience -->
+					<section id="experience">
+						<header class="major">
+							<h2>Experience</h2>
+						</header>
+
+						<div class="timeline-stack">
+
+							<!-- Grouped University of Moratuwa Roles -->
+							<article class="org-card">
+								<div class="org-header">
+									<div class="org-logos">
+										<img src="assets/logos/UoM_logo.jpg" alt="University of Moratuwa Logo" class="org-logo" />
+										<img src="assets/logos/dome_logo.jpg" alt="Department of Mechanical Engineering Logo" class="org-logo" />
+									</div>
+									<div class="org-title-group">
+										<h3>University of Moratuwa</h3>
+										<p class="org-subtitle">Department of Mechanical Engineering | Moratuwa, Sri Lanka</p>
+									</div>
+								</div>
+
+								<div class="role-timeline">
+									<div class="role-item">
+										<div class="role-header">
+											<h4>Temporary Lecturer</h4>
+											<span class="role-meta">Full-time | Feb 2026 - Present</span>
+										</div>
+										<p class="role-desc">Deliver undergraduate lectures and coordinate laboratory practicals across mechatronics, industrial automation (ME4463), 3D vision (ME4740), and instrumentation (ME2041, ME2281); co-supervise final-year research on redundant manipulators for aircraft wing fuel tank inspection; Convener, Department Safety Committee.</p>
+									</div>
+
+									<div class="role-item">
+										<div class="role-header">
+											<h4>Temporary Instructor</h4>
+											<span class="role-meta">Full-time | Jul 2025 - Jan 2026</span>
+										</div>
+										<p class="role-desc">Conducted undergraduate laboratory practicals in industrial automation (Siemens and Yokogawa PLC Ladder Logic) and micro/nano engineering (COMSOL Multiphysics MEMS FEA); mentored student hardware prototyping and assessments.</p>
+									</div>
+
+									<div class="role-item">
+										<div class="role-header">
+											<h4>Visiting Instructor</h4>
+											<span class="role-meta">Part-time | Mar 2025 - Jun 2025</span>
+										</div>
+										<p class="role-desc">Appointed during final undergraduate year to instruct first-year ME1033 (Mechanics) laboratory sessions on experimental kinematic analysis of four-bar linkage mechanisms.</p>
+									</div>
+								</div>
+							</article>
+
+							<!-- SDUST -->
+							<article class="org-card">
+								<div class="org-header">
+									<div class="org-logos">
+										<img src="assets/logos/SDUST_logo.png" alt="SDUST Logo" class="org-logo" />
+									</div>
+									<div class="org-title-group">
+										<h3>Research Intern</h3>
+										<p class="org-subtitle">College of Mechanical and Electronic Engineering, Shandong University of Science and Technology (SDUST) | Qingdao, China | Mar 2024 - Jun 2024</p>
+									</div>
+								</div>
+								<p class="role-desc">Participated in research activities, laboratory and industry visits, and advanced manufacturing training. Gained familiarity with ROS2 frameworks and Open3D-based simulations for robotic manipulators.</p>
+							</article>
+
+							<!-- Ansell Lanka -->
+							<article class="org-card">
+								<div class="org-header">
+									<div class="org-logos">
+										<img src="assets/logos/Ansell_logo.png" alt="Ansell Lanka Logo" class="org-logo" />
+									</div>
+									<div class="org-title-group">
+										<h3>Engineering Intern</h3>
+										<p class="org-subtitle">Vision and AI Team, GE &amp; MT Department, Ansell Lanka (Pvt) Ltd | Biyagama, Sri Lanka | Dec 2023 - Feb 2024</p>
+									</div>
+								</div>
+								<p class="role-desc">Developed an in-line former defect detection workflow using encoder-synchronized laser profile 3D point clouds, component segmentation, geometric regression fitting, and absolute area error thresholding.</p>
+							</article>
+
+						</div>
+					</section>
+
+					<!-- Section 4: Education -->
+					<section id="education">
+						<header class="major">
+							<h2>Education</h2>
+						</header>
+
+						<div class="timeline-stack">
+
+							<article class="org-card">
+								<div class="org-header">
+									<div class="org-logos">
+										<img src="assets/logos/UoM_logo.jpg" alt="University of Moratuwa Logo" class="org-logo" />
+										<img src="assets/logos/dome_logo.jpg" alt="Department of Mechanical Engineering Logo" class="org-logo" />
+										<img src="assets/logos/MSES_logo.jpg" alt="Mechatronic Systems Engineering Stream Logo" class="org-logo" />
+									</div>
+									<div class="org-title-group">
+										<h3>University of Moratuwa</h3>
+										<p class="org-subtitle">B.Sc. Engineering (Hons.) in Mechanical Engineering | Specialization: Mechatronic Systems Engineering | Aug 2021 - Jun 2025</p>
+									</div>
+								</div>
+								<ul class="edu-highlights">
+									<li><strong>First Class Honours</strong> | GPA: 3.93 / 4.00 | Ranked 3rd out of 120 students</li>
+									<li>Dean's List: Semesters 1, 2, 3, 4, 5, and 8</li>
+								</ul>
+								<a href="assets/docs/Transcript_Ramindu_Web.pdf" target="_blank" rel="noopener" class="button small" data-pdf-btn="true">View Academic Transcript (PDF)</a>
+							</article>
+
+							<article class="org-card">
+								<div class="org-header">
+									<div class="org-logos">
+										<img src="assets/logos/ananda_logo.png" alt="Ananda College Logo" class="org-logo" />
+									</div>
+									<div class="org-title-group">
+										<h3>Ananda College, Colombo 10</h3>
+										<p class="org-subtitle">G.C.E. Advanced Level (Physical Science Stream) | Jan 2017 - Aug 2019</p>
+									</div>
+								</div>
+								<ul class="edu-highlights">
+									<li>4A Grades: Combined Mathematics, Physics, Chemistry, General English</li>
+									<li>Z-Score: 2.704 | Island Rank: 79 out of 47,000+ candidates</li>
+								</ul>
+							</article>
+
+						</div>
+					</section>
+
+					<!-- Section 5: Achievements -->
+					<section id="achievements">
+						<header class="major">
+							<h2>Achievements</h2>
+						</header>
+
+						<div class="achievements-grid">
+							<article class="achievement-card">
+								<img src="assets/logos/imeche_logo.jpg" alt="IMechE Logo" class="achievement-logo" />
+								<div>
+									<h3>IMechE Best Project Award 2025</h3>
+									<p class="achievement-meta">Institution of Mechanical Engineers | Oct 2026</p>
+									<p>Awarded for achieving the highest individual Final Year Project evaluation score across the graduating Mechanical Engineering batch (120 students) for the VORAC 7-DoF redundant manipulator project.</p>
+								</div>
+							</article>
+
+							<article class="achievement-card">
+								<img src="assets/logos/UoM_logo.jpg" alt="University of Moratuwa Logo" class="achievement-logo" />
+								<div>
+									<h3>Dean's List, Faculty of Engineering</h3>
+									<p class="achievement-meta">University of Moratuwa | 6 Semesters</p>
+									<p>Named to the Faculty of Engineering Dean's List across six undergraduate semesters (Semesters 1, 2, 3, 4, 5, and 8).</p>
+								</div>
+							</article>
+						</div>
+					</section>
+
+					<!-- Section 6: Leadership & Service -->
+					<section id="service">
+						<header class="major">
+							<h2>Leadership &amp; Service</h2>
+						</header>
+
+						<ul class="service-list">
+							<li>
+								<span><strong>Co-Chair</strong>, Registration, Publicity &amp; IT Committee, iMERS 2026</span>
+								<span class="service-date">May 2026 - Present</span>
+							</li>
+							<li>
+								<span><strong>Organizing Committee Member</strong>, Logistics Committee, MERS 2025</span>
+								<span class="service-date">Dec 2025 - Jan 2026</span>
+							</li>
+							<li>
+								<span><strong>Prototype Exhibitor</strong>, Techno 2025 National Engineering Exhibition (VORAC Prototype)</span>
+								<span class="service-date">Oct 2025</span>
+							</li>
+							<li>
+								<span><strong>Batch Representative</strong>, Mechatronic Systems Engineering Stream, Batch 20</span>
+								<span class="service-date">2021 - 2025</span>
+							</li>
+							<li>
+								<span><strong>Exhibit Demonstrator</strong> (EXMO 2023) &amp; <strong>Organizing Committee Member</strong> (MechatronX 2023)</span>
+								<span class="service-date">Jul 2023</span>
+							</li>
+							<li>
+								<span><strong>Student Affiliate Member</strong>, Institution of Mechanical Engineers (IMechE)</span>
+								<span class="service-date">Current</span>
+							</li>
+						</ul>
+					</section>
+
+					<!-- Section 7: Gallery -->
+					<section id="gallery">
+						<header class="major">
+							<h2>Gallery</h2>
+						</header>
+
+						<div class="gallery-widget" id="portfolio-gallery">
+							<div class="gallery-stage">
+								<div class="gallery-photo-pane">
+									<img id="gallery-main-img" src="images/gallery/01_convocation_chancellor.jpg" alt="University of Moratuwa Convocation" />
+								</div>
+								<div class="gallery-info-pane">
+									<div>
+										<span class="gallery-counter" id="gallery-counter">Photo 1 of 9</span>
+										<h3 class="gallery-title" id="gallery-title">University of Moratuwa Convocation</h3>
+										<p class="gallery-desc" id="gallery-desc"></p>
+									</div>
+									<div class="gallery-controls">
+										<button type="button" id="gallery-prev" class="button small gallery-nav-btn">Prev</button>
+										<button type="button" id="gallery-next" class="button primary small gallery-nav-btn">Next</button>
+									</div>
+								</div>
+							</div>
+							<div class="gallery-thumbs" id="gallery-thumbs" aria-label="Gallery thumbnails"></div>
+						</div>
+					</section>
+
+				</div>
 			</div>
 
-		<script src="assets/js/jquery.min.js"></script>
-			<script src="assets/js/browser.min.js"></script>
-			<script src="assets/js/breakpoints.min.js"></script>
-			<script src="assets/js/util.js"></script>
-			<script src="assets/js/main.js"></script>
+			<!-- Shared Left Sidebar (Populated centrally by assets/js/portfolio.js) -->
+			<div id="sidebar"></div>
+
+		</div>
+
+		<!-- Scripts -->
+		<!-- <script src="assets/js/jquery.min.js"></script>
+		<script src="assets/js/browser.min.js"></script>
+		<script src="assets/js/breakpoints.min.js"></script>
+		<script src="assets/js/util.js"></script> -->
+		<script src="assets/js/main.js"></script>
+		<script src="assets/js/portfolio.js"></script>
 
 	</body>
 </html>

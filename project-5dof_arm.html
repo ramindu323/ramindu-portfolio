@@ -1,254 +1,207 @@
 <!DOCTYPE HTML>
-<html>
+<html lang="en">
 	<head>
-		<title>5DOF Robot Arm Project - K.T.R.J. Weniwelkola</title>
+		<title>Rail-Mounted 5-DoF Robot Arm | Ramindu Weniwelkola</title>
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<link rel="stylesheet" href="assets/css/main.css" />
-		
-		<style>
-			/* Floating Back Button - Anchored Top Left */
-			#back-home-btn {
-				position: fixed;
-				top: 0;
-				left: 0;
-				width: 4em;
-				height: 4em;
-				line-height: 4em;
-				text-align: center;
-				font-size: 1.2em;
-				color: #f56a6a;
-				border-bottom: none;
-				z-index: 10001;
-				background-color: rgba(255, 255, 255, 0.9); 
-				border-bottom-right-radius: 0.5em;
-				box-shadow: 2px 2px 5px rgba(0,0,0,0.05); /* Slight shadow to lift it off the sidebar */
-				transition: color 0.2s ease-in-out, background-color 0.2s ease-in-out;
-			}
-			
-			#back-home-btn:hover {
-				color: #7f888f;
-				background-color: #ffffff;
-			}
-			
-			/* Adjusts sizing for smaller mobile screens */
-			@media screen and (max-width: 736px) {
-				#back-home-btn {
-					height: 3.5em;
-					width: 3.5em;
-					line-height: 3.5em;
-				}
-			}
-		</style>
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap" />
+		<!-- <link rel="stylesheet" href="assets/css/main.css" /> -->
+		<link rel="stylesheet" href="assets/css/custom.css" />
 	</head>
-	<body class="is-preload">
-
-		<a href="index.html" id="back-home-btn" title="Back to Home">
-			<span class="icon solid fa-arrow-left"></span>
-		</a>
+	<body class="is-preload" data-page="project">
 
 		<div id="wrapper">
 
-				<div id="main">
-						<div class="inner">
+			<!-- Main Content -->
+			<div id="main">
+				<div class="inner">
 
-							<!-- <header id="header">
-									<a href="index.html" class="logo"><strong>Project Report</strong></a>
-								</header> -->
+					<!-- Project Content -->
+					<section>
+						<header class="main project-page-header">
+							<h1>Rail-Mounted 5-DoF Robot Arm for Storage Applications</h1>
+							<div class="project-meta-strip">
+								<span class="meta-pill">5-DoF + Linear Rail</span>
+								<span class="meta-pill">PSO Link Optimization</span>
+								<span class="meta-pill">YOLOv8n-seg</span>
+								<span class="meta-pill">Open3D Digital Twin</span>
+								<span class="meta-pill">Firebase &amp; Flet App</span>
+							</div>
+						</header>
 
-							<section>
-									<header class="main">
-										<h1 style="font-size: 2.8em; line-height: 1.3; margin-bottom: 0.5em;">Design and Development of Rail Mounted 5DOF Robot Arm for Storage Applications</h1>
-									</header>
+						<span class="image main">
+							<video autoplay loop muted playsinline style="width: 100%; height: auto; display: block; object-fit: cover; border-radius: 6px;">
+								<source src="vids/sem5_vid_comb.mp4" type="video/mp4">
+								Your browser does not support the video tag.
+							</video>
+						</span>
 
-									<span class="image main" style="margin-bottom: 3em;">
-										<video autoplay loop muted playsinline style="width: 100%; height: auto; display: block; object-fit: cover; border-radius: 0.3em;">
-											<source src="vids/sem5_vid_comb.mp4" type="video/mp4">
-											Your browser does not support the video tag.
-										</video>
-									</span>
+						<p>This project covers the design and fabrication of a 5-Degree-of-Freedom (DoF) robotic manipulator mounted on a motorized linear lead-screw rail for automated storage and retrieval. The platform integrates optimized mechanical hardware, a YOLOv8 instance segmentation vision pipeline for container localization, and a Firebase-connected mobile application synchronized with an Open3D digital twin for remote monitoring and teleoperation.</p>
 
-									<p style="text-align: justify;">This project focuses on the end-to-end design and development of a custom 5-Degree-of-Freedom (DOF) robotic manipulator, physically mounted on a motorized linear rail to expand its operational workspace. The system is engineered as a fully integrated smart automation platform. It combines optimized mechanical hardware, a deep learning-based computer vision pipeline for autonomous object detection, and a cloud-connected mobile application that interfaces with a real-time digital twin of the robot for remote monitoring and teleoperation.</p>
+						<hr class="major" />
 
-									<hr class="major" />
+						<h2>Mechanical Design &amp; Optimization</h2>
 
-									<h2>Mechanical Design & Optimization</h2>
-									
-                                    <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 2em; margin-bottom: 2em;">
-                                        <span class="image" style="flex: 1 1 40%; min-width: 250px; margin-bottom: 0;">
-                                            <img src="imgs_5DOF/link_length_optimization.jpg" alt="Link Length Optimization via PSO" style="width: 100%; border-radius: 0.3em; box-shadow: 0 4px 8px rgba(0,0,0,0.05);" />
-                                        </span>
-                                        <div style="flex: 1 1 50%; min-width: 300px;">
-                                            <p style="margin-bottom: 1em; text-align: justify;">The mechanical architecture was designed for warehouse picking applications. To maximize the end-effector's reach without compromising structural stability, the individual link lengths were optimized using a <strong>Particle Swarm Optimization (PSO)</strong> based algorithm. This ensured the defined workspace was fully accessible with desired orientations, while mathematically minimizing the required holding torques for the base actuators.</p>
-                                        </div>
-                                    </div>
-
-                                    <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 2em; margin-bottom: 2em;">
-                                        <div style="flex: 1 1 50%; min-width: 300px; order: 1;">
-                                            <p style="margin-bottom: 1em; text-align: justify;">Prior to physical fabrication, detailed Multi-Body Dynamics (MBD) and Finite Element Analysis (FEA) were performed. Stress and topology analyses guided the final design, while torque analyses dictated the motor selection.</p>
-                                            <p style="margin-bottom: 0; text-align: justify;">The entire manipulator assembly is mounted on a linear lead-screw rail mechanism, effectively providing a macro-scale 6th axis of mobility to service multiple storage racks along a horizontal plane.</p>
-                                        </div>
-                                        <span class="image" style="flex: 1 1 40%; min-width: 250px; margin-bottom: 0; order: 2;">
-                                            <video autoplay loop muted playsinline style="width: 100%; height: auto; display: block; object-fit: cover; border-radius: 0.3em; box-shadow: 0 4px 8px rgba(0,0,0,0.05);">
-                                                <source src="imgs_5DOF/MBD_simulation.mp4" type="video/mp4">
-                                            </video>
-                                        </span>
-                                    </div>
-
-									<hr class="major" />
-
-									<h2>Kinematics & Digital Twin Simulation</h2>
-                                    
-                                    <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 2em; margin-bottom: 2em;">
-                                        <span class="image" style="flex: 1 1 40%; min-width: 250px; margin-bottom: 0;">
-                                            <img src="imgs_5DOF/Kinematic%20Diagram.jpg" alt="Kinematic DH Parameter Diagram" style="width: 100%; border-radius: 0.3em; box-shadow: 0 4px 8px rgba(0,0,0,0.05);" />
-                                        </span>
-                                        <div style="flex: 1 1 50%; min-width: 300px;">
-                                            <p style="margin-bottom: 0; text-align: justify;">A comprehensive mathematical model of the robot was derived using geometric methods, establishing the forward and inverse kinematic frameworks necessary for the spatial positioning of the end-effector.</p>
-                                        </div>
-                                    </div>
-
-                                    <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 2em; margin-bottom: 2em;">
-                                        <div style="flex: 1 1 50%; min-width: 300px; order: 1;">
-                                            <p style="margin-bottom: 0; text-align: justify;">To safely validate motion planning algorithms, a real-time digital twin of the manipulator was developed. This simulation environment seamlessly visualizes the calculated Inverse Kinematics (IK) joint angles and physical constraints, allowing operators to verify trajectories before they are executed on the physical hardware.</p>
-                                        </div>
-                                        <span class="image" style="flex: 1 1 40%; min-width: 250px; margin-bottom: 0; order: 2;">
-                                            <video autoplay loop muted playsinline style="width: 100%; height: auto; display: block; object-fit: cover; border-radius: 0.3em; box-shadow: 0 4px 8px rgba(0,0,0,0.05);">
-                                                <source src="imgs_5DOF/5DOF_IK_simulation_vid.mp4" type="video/mp4">
-                                            </video>
-                                        </span>
-                                    </div>
-
-                                    <hr class="major" />
-
-									<h2>Vision System & Deep Learning Pipeline</h2>
-                                    
-                                    <p style="text-align: justify;">Autonomous object retrieval requires a robust environmental perception pipeline to dynamically locate unorganized storage containers and map them accurately into the robot's coordinate space.</p>
-
-                                    <div style="display: flex; flex-direction: column; gap: 2.5em; margin-bottom: 2em;">
-                                        
-                                        <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 2em;">
-                                            <span class="image" style="flex: 1 1 40%; min-width: 250px; margin-bottom: 0;">
-                                                <img src="imgs_5DOF/workspace_detection.jpg" alt="Workspace Calibration" style="width: 100%; border-radius: 0.3em; box-shadow: 0 4px 8px rgba(0,0,0,0.05);" />
-                                            </span>
-                                            <div style="flex: 1 1 50%; min-width: 300px;">
-                                                <h3 style="font-size: 1.2em; margin-bottom: 0.5em;">Workspace Definition</h3>
-                                                <p style="margin-bottom: 0; text-align: justify;">The vision pipeline initiates by isolating the operational workspace. A camera calibration framework detects the corner markers of the storage plane to establish a foundational reference grid.</p>
-                                            </div>
-                                        </div>
-
-                                        <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 2em;">
-                                            <div style="flex: 1 1 50%; min-width: 300px; order: 1;">
-                                                <h3 style="font-size: 1.2em; margin-bottom: 0.5em;">Object Detection via YOLOv8</h3>
-                                                <p style="margin-bottom: 0; text-align: justify;">A custom dataset was trained using the YOLOv8 segmentation model. The inference model provides real-time 2D bounding box detection and semantic segmentation of the target storage containers on the workspace surface.</p>
-                                            </div>
-                                            <span class="image" style="flex: 1 1 40%; min-width: 250px; margin-bottom: 0; order: 2;">
-                                                <video autoplay loop muted playsinline style="width: 100%; height: auto; display: block; object-fit: cover; border-radius: 0.3em; box-shadow: 0 4px 8px rgba(0,0,0,0.05);">
-                                                    <source src="imgs_5DOF/cont_detect_results.mp4" type="video/mp4">
-                                                </video>
-                                            </span>
-                                        </div>
-
-                                        <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 2em;">
-                                            <span class="image" style="flex: 1 1 40%; min-width: 250px; margin-bottom: 0; display: flex; flex-direction: column; gap: 1em;">
-                                                <img src="imgs_5DOF/perspective_transform.jpg" alt="Perspective Transformation" style="width: 100%; border-radius: 0.3em; box-shadow: 0 4px 8px rgba(0,0,0,0.05);" />
-                                                <img src="imgs_5DOF/cont_orientation_detection.jpg" alt="Orientation Detection" style="width: 100%; border-radius: 0.3em; box-shadow: 0 4px 8px rgba(0,0,0,0.05);" />
-                                            </span>
-                                            <div style="flex: 1 1 50%; min-width: 300px;">
-                                                <h3 style="font-size: 1.2em; margin-bottom: 0.5em;">Spatial Mapping & Orientation</h3>
-                                                <p style="margin-bottom: 1em; text-align: justify;">To calculate physical grasping coordinates from a single monocular camera feed, the system employs Perspective Transformation (Homography). The 2D pixel coordinates of the detected containers are mathematically projected into the robot's real-world 3D base coordinate frame.</p>
-                                                <p style="margin-bottom: 0; text-align: justify;">Simultaneously, geometric contour analysis calculates the yaw orientation of each container, ensuring the end-effector aligns with the object for secure pick-and-place maneuver.</p>
-                                            </div>
-                                        </div>
-
-                                        <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 2em;">
-                                            <div style="flex: 1 1 50%; min-width: 300px; order: 1;">
-                                                <h3 style="font-size: 1.2em; margin-bottom: 0.5em;">Digital Twin Integration</h3>
-                                                <p style="margin-bottom: 0; text-align: justify;">Once detected and mapped, the physical target containers are dynamically instantiated inside the Open3D digital twin. This creates a synchronized virtual environment where the system can visualize its trajectories before interacting with the real world.</p>
-                                            </div>
-                                            <span class="image" style="flex: 1 1 40%; min-width: 250px; margin-bottom: 0; order: 2;">
-                                                <video autoplay loop muted playsinline style="width: 100%; height: auto; display: block; object-fit: cover; border-radius: 0.3em; box-shadow: 0 4px 8px rgba(0,0,0,0.05);">
-                                                    <source src="imgs_5DOF/o3d_cont_detect_visualization.mp4" type="video/mp4">
-                                                </video>
-                                            </span>
-                                        </div>
-
-                                    </div>
-
-                                    <hr class="major" />
-
-									<h2>Control Architecture & Mobile Interface</h2>
-                                    
-                                    <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 2em; margin-bottom: 2em;">
-                                        <span class="image" style="flex: 1 1 40%; min-width: 250px; margin-bottom: 0;">
-                                            <img src="imgs_5DOF/communication_diagram.jpg" alt="Communication Architecture Diagram" style="width: 100%; border-radius: 0.3em; box-shadow: 0 4px 8px rgba(0,0,0,0.05);" />
-                                        </span>
-                                        <div style="flex: 1 1 50%; min-width: 300px;">
-                                            <p style="margin-bottom: 1.5em; text-align: justify;">Teleoperation and system monitoring are executed via a custom-built mobile application, developed in Python using the Flutter-based <strong>Flet</strong> framework with cross-platform compatibility.</p>
-                                            <p style="margin-bottom: 0; text-align: justify;">The application utilizes the Google Firebase real-time database as its central communication hub. Because the backend relies on Firestore's real-time listeners, the physical robot, the Open3D digital twin, and the mobile GUI remain highly synchronized.</p>
-                                        </div>
-                                    </div>
-
-                                    <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 2em; margin-bottom: 2em;">
-                                        <div style="flex: 1 1 50%; min-width: 300px; order: 1;">
-                                            <h3 style="font-size: 1.2em; margin-bottom: 0.5em;">Teleoperation</h3>
-                                            <p style="margin-bottom: 0; text-align: justify;">Operators can use the app to submit specific joint parameters, initialize autonomous picking routines, and wirelessly stream manual control inputs directly to the physical hardware. The dual-controller setup (PC for heavy spatial processing, Arduino for low-level stepper stepping) ensures smooth, physical executions.</p>
-                                        </div>
-                                        <span class="image" style="flex: 1 1 40%; min-width: 250px; margin-bottom: 0; order: 2;">
-                                            <video autoplay loop muted playsinline style="width: 100%; height: auto; display: block; object-fit: cover; border-radius: 0.3em; box-shadow: 0 4px 8px rgba(0,0,0,0.05);">
-                                                <source src="imgs_5DOF/arm_mnaul_control.mp4" type="video/mp4">
-                                            </video>
-                                        </span>
-                                    </div>
-
-								</section>
-
+						<div class="project-split">
+							<div class="project-split-media">
+								<span class="image fit" style="margin-bottom: 0;">
+									<img src="imgs_5DOF/link_length_optimization.jpg" alt="Link Length Optimization via PSO" style="border-radius: 6px; box-shadow: 0 4px 8px rgba(0,0,0,0.05);" />
+								</span>
+							</div>
+							<div class="project-split-text">
+								<p style="margin-bottom: 0;">Individual link lengths were optimized using a <strong>Particle Swarm Optimization (PSO)</strong> formulation to maximize reach across the target storage workspace while minimizing static holding torques at the base joints.</p>
+							</div>
 						</div>
-					</div>
 
-				<div id="sidebar">
-						<div class="inner">
-
-							<section id="profile" style="text-align: center; padding: 0.5em 0 1em 0;">
-								<img src="images/ME.jpeg" alt="K.T.R.J. Weniwelkola" style="border-radius: 50%; width: 140px; height: 140px; object-fit: cover; display: block; margin: 0 auto 1.5em auto; border: 3px solid #f56a6a;" />
-								
-								<h2 style="font-size: 1.4em; margin-bottom: 0.2em; color: #3d4449;">K.T.R.J. Weniwelkola</h2>
-								<p style="font-size: 0.9em; line-height: 1.3; margin-bottom: 1em; font-weight: 600;">B.Sc. Eng (Hons) in Mechanical Engineering<br><span style="font-weight: 300; font-size: 0.9em;">Specialized in Mechatronics</span></p>
-								
-								<p style="font-size: 0.85em; line-height: 1.5; margin-bottom: 0em; text-align: left; border-bottom: 1px solid #efefef; padding-bottom: 1em;">
-									<strong>Email:</strong> K.T.R.J.w@uom.lk<br>
-									<strong>Phone:</strong> (+94) 772322298
-								</p>
-							
-								<div style="text-align: left; padding-top: 0.5em;">
-									<h3 style="font-size: 0.85em; text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 0.8em; color: #7f888f;">Projects</h3>
-									<ul style="list-style: none; padding-left: 0; line-height: 1.4;">
-										<li style="margin-bottom: 0.5em;"><a href="index.html#interdum" style="font-size: 0.8em; text-decoration: none; font-weight: 600; border-bottom: none;">• Vision-based redundant robotic manipulator for accessing confined spaces</a></li>
-										<li style="margin-bottom: 0.5em;"><a href="index.html#nulla" style="font-size: 0.8em; text-decoration: none; font-weight: 600; border-bottom: none;">• Automated Multi-Pass 3D Laser Scanning System</a></li>
-										<li style="margin-bottom: 0.5em;"><a href="index.html#tempus" style="font-size: 0.8em; text-decoration: none; font-weight: 600; border-bottom: none;">• Design and Development of Rail Mounted 5DOF Robot Arm for Storage</a></li>
-										<li style="margin-bottom: 0.5em;"><a href="index.html#sedetiam" style="font-size: 0.8em; text-decoration: none; font-weight: 600; border-bottom: none;">• Design and Simulation of a MEMS Based platform for Microscope</a></li>
-										<li style="margin-bottom: 0.5em;"><a href="index.html#feugiat" style="font-size: 0.8em; text-decoration: none; font-weight: 600; border-bottom: none;">• Smart Environment Monitoring Station</a></li>
-										<li style="margin-bottom: 1.5em;"><a href="index.html#amet" style="font-size: 0.8em; text-decoration: none; font-weight: 600; border-bottom: none;">• Development of a Smart Factory Automation System</a></li>
-										
-										<li><a href="index.html#publications" style="font-size: 0.85em; text-decoration: none; font-weight: 700; border-bottom: none; color: #f56a6a;">→ View Publications</a></li>
-									</ul>
-								</div>
-							</section>
-
-							<footer id="footer">
-									<p class="copyright">&copy; K.T.R.J. Weniwelkola. All rights reserved. Design: <a href="https://html5up.net">HTML5 UP</a>.</p>
-							</footer>
-
+						<div class="project-split">
+							<div class="project-split-text">
+								<p>Prior to CNC laser-cut fabrication, Multi-Body Dynamics (MBD) simulations in MSC Adams and Finite Element Analysis (FEA) in SolidWorks guided topology reduction and actuator torque selection.</p>
+								<p style="margin-bottom: 0;">Mounting the manipulator on a lead-screw linear rail adds a macro-scale horizontal translation axis capable of servicing multiple adjacent storage racks.</p>
+							</div>
+							<div class="project-split-media">
+								<span class="image fit" style="margin-bottom: 0;">
+									<video autoplay loop muted playsinline style="width: 100%; height: auto; display: block; object-fit: cover; border-radius: 6px; box-shadow: 0 4px 8px rgba(0,0,0,0.05);">
+										<source src="imgs_5DOF/MBD_simulation.mp4" type="video/mp4">
+									</video>
+								</span>
+							</div>
 						</div>
-					</div>
 
+						<hr class="major" />
+
+						<h2>Kinematics &amp; Digital Twin Simulation</h2>
+
+						<div class="project-split">
+							<div class="project-split-media">
+								<span class="image fit" style="margin-bottom: 0;">
+									<img src="imgs_5DOF/Kinematic%20Diagram.jpg" alt="Kinematic DH Parameter Diagram" style="border-radius: 6px; box-shadow: 0 4px 8px rgba(0,0,0,0.05);" />
+								</span>
+							</div>
+							<div class="project-split-text">
+								<p style="margin-bottom: 0;">Analytical forward and inverse kinematic equations were derived geometrically to compute joint angles required for target end-effector positions and pick orientations.</p>
+							</div>
+						</div>
+
+						<div class="project-split">
+							<div class="project-split-text">
+								<p style="margin-bottom: 0;">An Open3D real-time digital twin visualizes computed inverse kinematic joint states and physical joint limits, enabling trajectory verification prior to hardware execution.</p>
+							</div>
+							<div class="project-split-media">
+								<span class="image fit" style="margin-bottom: 0;">
+									<video autoplay loop muted playsinline style="width: 100%; height: auto; display: block; object-fit: cover; border-radius: 6px; box-shadow: 0 4px 8px rgba(0,0,0,0.05);">
+										<source src="imgs_5DOF/5DOF_IK_simulation_vid.mp4" type="video/mp4">
+									</video>
+								</span>
+							</div>
+						</div>
+
+						<hr class="major" />
+
+						<h2>Vision System &amp; Deep Learning Pipeline</h2>
+
+						<p>Autonomous retrieval relies on an overhead monocular camera pipeline to locate unorganized storage containers and project their coordinates into the manipulator base frame.</p>
+
+						<div class="project-split">
+							<div class="project-split-media">
+								<span class="image fit" style="margin-bottom: 0;">
+									<img src="imgs_5DOF/workspace_detection.jpg" alt="Workspace Calibration" style="border-radius: 6px; box-shadow: 0 4px 8px rgba(0,0,0,0.05);" />
+								</span>
+							</div>
+							<div class="project-split-text">
+								<h3>Workspace Definition</h3>
+								<p style="margin-bottom: 0;">Corner markers on the storage surface are detected to calibrate the camera plane and establish the operational reference grid.</p>
+							</div>
+						</div>
+
+						<div class="project-split">
+							<div class="project-split-text">
+								<h3>Object Detection via YOLOv8</h3>
+								<p style="margin-bottom: 0;">A custom-trained YOLOv8n-seg instance segmentation model performs real-time bounding box detection and mask extraction for storage containers on the workspace plane.</p>
+							</div>
+							<div class="project-split-media">
+								<span class="image fit" style="margin-bottom: 0;">
+									<video autoplay loop muted playsinline style="width: 100%; height: auto; display: block; object-fit: cover; border-radius: 6px; box-shadow: 0 4px 8px rgba(0,0,0,0.05);">
+										<source src="imgs_5DOF/cont_detect_results.mp4" type="video/mp4">
+									</video>
+								</span>
+							</div>
+						</div>
+
+						<div class="project-split">
+							<div class="project-split-media" style="display: flex; flex-direction: column; gap: 0.9rem;">
+								<img src="imgs_5DOF/perspective_transform.jpg" alt="Perspective Transformation" style="width: 100%; border-radius: 6px; box-shadow: 0 4px 8px rgba(0,0,0,0.05);" />
+								<img src="imgs_5DOF/cont_orientation_detection.jpg" alt="Orientation Detection" style="width: 100%; border-radius: 6px; box-shadow: 0 4px 8px rgba(0,0,0,0.05);" />
+							</div>
+							<div class="project-split-text">
+								<h3>Spatial Mapping &amp; Orientation</h3>
+								<p>Homography-based perspective transformation projects 2D pixel centroids of detected containers into the robot's physical base coordinate frame.</p>
+								<p style="margin-bottom: 0;">Contour analysis extracts the planar yaw angle of each container so the gripper aligns accurately during pick-and-place operations.</p>
+							</div>
+						</div>
+
+						<div class="project-split">
+							<div class="project-split-text">
+								<h3>Digital Twin Integration</h3>
+								<p style="margin-bottom: 0;">Detected containers are dynamically instantiated inside the Open3D virtual scene, synchronizing physical workspace state with planned manipulator trajectories.</p>
+							</div>
+							<div class="project-split-media">
+								<span class="image fit" style="margin-bottom: 0;">
+									<video autoplay loop muted playsinline style="width: 100%; height: auto; display: block; object-fit: cover; border-radius: 6px; box-shadow: 0 4px 8px rgba(0,0,0,0.05);">
+										<source src="imgs_5DOF/o3d_cont_detect_visualization.mp4" type="video/mp4">
+									</video>
+								</span>
+							</div>
+						</div>
+
+						<hr class="major" />
+
+						<h2>Control Architecture &amp; Mobile Interface</h2>
+
+						<div class="project-split">
+							<div class="project-split-media">
+								<span class="image fit" style="margin-bottom: 0;">
+									<img src="imgs_5DOF/communication_diagram.jpg" alt="Communication Architecture Diagram" style="border-radius: 6px; box-shadow: 0 4px 8px rgba(0,0,0,0.05);" />
+								</span>
+							</div>
+							<div class="project-split-text">
+								<p>Remote monitoring and teleoperation are implemented through a cross-platform mobile application built in Python using the Flutter-based <strong>Flet</strong> framework.</p>
+								<p style="margin-bottom: 0;">Google Firebase Realtime Database serves as the state synchronization broker between the physical manipulator, the Open3D digital twin, and the mobile interface.</p>
+							</div>
+						</div>
+
+						<div class="project-split">
+							<div class="project-split-text">
+								<h3>Teleoperation</h3>
+								<p style="margin-bottom: 0;">Operators can command individual joint targets, trigger autonomous pick routines, and stream manual control inputs wirelessly. The host PC executes perception and kinematics while an Arduino Mega manages low-level stepper actuation.</p>
+							</div>
+							<div class="project-split-media">
+								<span class="image fit" style="margin-bottom: 0;">
+									<video autoplay loop muted playsinline style="width: 100%; height: auto; display: block; object-fit: cover; border-radius: 6px; box-shadow: 0 4px 8px rgba(0,0,0,0.05);">
+										<source src="imgs_5DOF/arm_mnaul_control.mp4" type="video/mp4">
+									</video>
+								</span>
+							</div>
+						</div>
+
+					</section>
+
+				</div>
 			</div>
 
-		<script src="assets/js/jquery.min.js"></script>
-			<script src="assets/js/browser.min.js"></script>
-			<script src="assets/js/breakpoints.min.js"></script>
-			<script src="assets/js/util.js"></script>
-			<script src="assets/js/main.js"></script>
+			<!-- Shared Left Sidebar (Populated centrally by assets/js/portfolio.js) -->
+			<div id="sidebar"></div>
+
+		</div>
+
+		<!-- Scripts -->
+		<!-- <script src="assets/js/jquery.min.js"></script>
+		<script src="assets/js/browser.min.js"></script>
+		<script src="assets/js/breakpoints.min.js"></script>
+		<script src="assets/js/util.js"></script> -->
+		<script src="assets/js/main.js"></script>
+		<script src="assets/js/portfolio.js"></script>
 
 	</body>
 </html>

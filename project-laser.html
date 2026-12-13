@@ -1,229 +1,277 @@
 <!DOCTYPE HTML>
-<html>
+<html lang="en">
 	<head>
-		<title>Laser Scanner Project - K.T.R.J. Weniwelkola</title>
+		<title>Automated Multi-Pass 3D Laser Scanning System | Ramindu Weniwelkola</title>
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<link rel="stylesheet" href="assets/css/main.css" />
-		
-		<style>
-			/* Floating Back Button - Anchored Top Left */
-			#back-home-btn {
-				position: fixed;
-				top: 0;
-				left: 0;
-				width: 4em;
-				height: 4em;
-				line-height: 4em;
-				text-align: center;
-				font-size: 1.2em;
-				color: #f56a6a;
-				border-bottom: none;
-				z-index: 10001;
-				background-color: rgba(255, 255, 255, 0.9); 
-				border-bottom-right-radius: 0.5em;
-				box-shadow: 2px 2px 5px rgba(0,0,0,0.05); /* Slight shadow to lift it off the sidebar */
-				transition: color 0.2s ease-in-out, background-color 0.2s ease-in-out;
-			}
-			
-			#back-home-btn:hover {
-				color: #7f888f;
-				background-color: #ffffff;
-			}
-			
-			/* Adjusts sizing for smaller mobile screens */
-			@media screen and (max-width: 736px) {
-				#back-home-btn {
-					height: 3.5em;
-					width: 3.5em;
-					line-height: 3.5em;
-				}
-			}
-		</style>
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap" />
+		<!-- <link rel="stylesheet" href="assets/css/main.css" /> -->
+		<link rel="stylesheet" href="assets/css/custom.css" />
 	</head>
-	<body class="is-preload">
-
-		<a href="index.html" id="back-home-btn" title="Back to Home">
-			<span class="icon solid fa-arrow-left"></span>
-		</a>
+	<body class="is-preload" data-page="project">
 
 		<div id="wrapper">
 
-				<div id="main">
-						<div class="inner">
+			<!-- Main Content -->
+			<div id="main">
+				<div class="inner">
 
-							<!-- <header id="header">
-									<a href="index.html" class="logo"><strong>Project Report</strong></a>
-								</header> -->
+					<!-- Project Content -->
+					<section>
+						<header class="main project-page-header">
+							<h1>Automated Multi-Pass 3D Laser Scanning System</h1>
+							<div class="project-meta-strip">
+								<span class="meta-pill">3D Laser Triangulation</span>
+								<span class="meta-pill">5-Parameter Kinematic Calibration</span>
+								<span class="meta-pill">30&deg; Inclined Magnetic Coupling</span>
+								<span class="meta-pill">Open3D &amp; Constrained 6-DOF ICP</span>
+							</div>
+						</header>
 
-							<section>
-									<header class="main">
-										<h1 style="font-size: 2.8em; line-height: 1.3; margin-bottom: 0.5em;">Automated Multi-Pass 3D Laser Scanning System</h1>
-									</header>
+						<span class="image main">
+							<video autoplay loop muted playsinline style="width: 100%; height: auto; display: block; object-fit: cover; border-radius: 6px;">
+								<source src="vids/laser_scanner_int_vid.mp4" type="video/mp4">
+								Your browser does not support the video tag.
+							</video>
+						</span>
 
-									<span class="image main" style="margin-bottom: 3em;">
-										<video autoplay loop muted playsinline style="width: 100%; height: auto; display: block; object-fit: cover; border-radius: 0.3em;">
-											<source src="vids/laser_scanner_int_vid.mp4" type="video/mp4">
-											Your browser does not support the video tag.
-										</video>
-									</span>
+						<p>Low-cost rotational 3D laser triangulation scanners built from consumer optical sensors and motorized turntables are susceptible to coupled mechanical misalignments. These tolerances introduce systematic geometric distortions including structural skew and volumetric coning.</p>
 
-									<p style="text-align: justify;">The integration of consumer-grade optical sensors and motorized rotational platforms has expanded the accessibility of 3D point cloud acquisition.  However, these accessible systems are highly susceptible to coupled mechanical misalignments, which manifest as geometric distortions such as structural skew and volumetric cone shaping effects.</p>
-                                    
-                                    <p style="text-align: justify;">To overcome these physical limitations without requiring expensive precision manufacturing, we developed a novel closed-loop, five-parameter kinematic calibration framework. This system utilizes Meta-Heuristic Optimization to estimate and correct structural assembly tolerances entirely through software.</p>
+						<p>To compensate for assembly tolerances in software without precision-machined optical mounts, we formulated a closed-loop five-parameter kinematic calibration framework solved via Particle Swarm Optimization (PSO). Building on this calibrated foundation, we developed a 30-degree inclined plate architecture with a passive magnetic kinematic coupling to capture four discrete scanning passes using a single rotary actuator and reconstruct occluded surfaces.</p>
 
-									<p style="text-align: justify;">Building upon this calibrated foundation, we introduced an inclined plate architecture to reduce the severe line-of-sight occlusions inherent to standard single-axis scanning. By systematically capturing and aligning redundant point cloud data across four distinct rotational passes, the system successfully reconstructs complex, hidden topologies. My ongoing work focuses on refining this multi-pass registration process to handle complex geometric structures.</p>
-									
-									<hr class="major" />
+						<hr class="major" />
 
-									<h2>System Architecture & Hardware Setup</h2>
-									
-                                    <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 2em; margin-bottom: 2em;">
-                                        <span class="image" style="flex: 1 1 40%; min-width: 250px; margin-bottom: 0;">
-                                            <img src="imgs_laser/prototype.jpg" alt="Hardware Prototype" style="width: 100%; border-radius: 0.3em; box-shadow: 0 4px 8px rgba(0,0,0,0.05);" />
-                                        </span>
-                                        <div style="flex: 1 1 50%; min-width: 300px;">
-                                            <p style="margin-bottom: 1em; text-align: justify;">The scanner's hardware architecture relies on affordable, off-the-shelf components. The optical acquisition module consists of a 1-Megapixel USB camera and a 5 mW (650 nm) continuous-wave line laser, mounted in a portrait orientation to maximize the vertical scanning volume.</p>
-                                            <p style="margin-bottom: 0; text-align: justify;">The rotational platform is driven by a geared stepper motor coupled with a TMC2209 driver to ensure vibration-free angular steps. A 3D-printed geometric primitive (a small cuboid) is temporarily placed on the turntable to act as a target for the self-calibration phase.</p>
-                                        </div>
-                                    </div>
+						<h2>System Architecture &amp; Hardware Setup</h2>
 
-                                    <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 2em; margin-bottom: 2em;">
-                                        <div style="flex: 1 1 35%; min-width: 300px; order: 1;">
-                                            <p style="margin-bottom: 1em; text-align: justify;">A dual-controller setup manages the workflow. A main workstation (PC) handles the heavy spatial processing, kinematic calculations, and optimization algorithms.</p>
-                                            <p style="margin-bottom: 0; text-align: justify;">Simultaneously, an Arduino Nano microcontroller acts as the low-level firmware. It parses serial commands from the PC to execute precise stepper motor rotations and synchronize the high-speed transistor switching of the line laser.</p>
-                                        </div>
-                                        <span class="image" style="flex: 1 1 40%; min-width: 250px; margin-bottom: 0; order: 2;">
-                                            <img src="imgs_laser/architecture.jpg" alt="Control Architecture" style="width: 100%; border-radius: 0.3em; box-shadow: 0 4px 8px rgba(0,0,0,0.05);" />
-                                        </span>
-                                    </div>
-
-									<hr class="major" />
-
-									<h2>Differential Optical Capture & Thresholding</h2>
-                                    
-                                    <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 2em; margin-bottom: 2em;">
-                                        <span class="image" style="flex: 1 1 40%; min-width: 250px; margin-bottom: 0;">
-                                            <img src="imgs_laser/laser_threshold.jpg" alt="Differential Optical Capture" style="width: 100%; border-radius: 0.3em; box-shadow: 0 4px 8px rgba(0,0,0,0.05);" />
-                                        </span>
-                                        <div style="flex: 1 1 50%; min-width: 300px;">
-                                            <p style="margin-bottom: 0; text-align: justify;">Consumer-grade lasers and cameras are highly susceptible to ambient light noise. To extract a clean laser profile, the system executes a differential optical capture. At every rotational step, the microcontroller captures an ambient frame (laser off) and an active frame (laser on). By performing pixel-wise image subtraction and applying a binary intensity threshold, the ambient background is completely neutralized, isolating a distinct 2D pixel profile of the laser line regardless of the object's surface texture.</p>
-                                        </div>
-                                    </div>
-
-                                    <hr class="major" />
-
-									<h2>Five-Parameter Kinematic Error Modeling</h2>
-                                    
-                                    <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 2em; margin-bottom: 2em;">
-                                        <div style="flex: 1 1 35%; min-width: 300px; order: 1;">
-                                            <p style="margin-bottom: 1em; text-align: justify;">To map the 2D laser pixels into a 3D coordinate space, a mathematical framework is required to transform points from the Camera Coordinate Frame to the Turntable Frame.</p>
-                                            <p style="margin-bottom: 0; text-align: justify;">To account for the inevitable mechanical assembly tolerances, we derived a comprehensive kinematic model containing five extrinsic parameters: Lateral Eccentricity (<i>X<sub>t</sub></i>), Orthogonal Depth Offset (<i>Z<sub>t</sub></i>), Laser Triangulation Yaw (<i>&alpha;<sub>l</sub></i>), Camera Pitch (<i>&beta;<sub>c</sub></i>), and Laser Plumb Tilt (<i>&beta;<sub>l</sub></i>). Through trigonometric transformations, this model corrects coupled angular tilts and translational eccentricities dynamically during rotation.</p>
-                                        </div>
-                                        <span class="image" style="flex: 1 1 40%; min-width: 250px; margin-bottom: 0; order: 2;">
-                                            <img src="imgs_laser/parameters.jpg" alt="Kinematic Error Parameters" style="width: 100%; border-radius: 0.3em; box-shadow: 0 4px 8px rgba(0,0,0,0.05);" />
-                                        </span>
-                                    </div>
-
-                                    <hr class="major" />
-
-									<h2>Calibration via Particle Swarm Optimization (PSO)</h2>
-                                    
-                                    <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 2em; margin-bottom: 2em;">
-                                        <span class="image" style="flex: 1 1 40%; min-width: 250px; margin-bottom: 0;">
-                                            <img src="imgs_laser/swarm_anchors.jpg" alt="Kinematic Anchors and Optimization" style="width: 100%; border-radius: 0.3em; box-shadow: 0 4px 8px rgba(0,0,0,0.05);" />
-                                        </span>
-                                        <div style="flex: 1 1 50%; min-width: 300px;">
-                                            <p style="margin-bottom: 1em; text-align: justify;">Gradient-descent algorithms often fail and stagnate in local minima when dealing with highly coupled rotational parameters. Therefore, we utilized Particle Swarm Optimization (PSO) to ensure robust global convergence.</p>
-                                            <p style="margin-bottom: 0; text-align: justify;">However, evaluating dense point clouds is computationally expensive. To solve this, the system first applies Statistical Outlier Removal (SOR) to filter noise, and then deterministically downsamples the 3D data into a sparse set of approximately 200 "Kinematic Anchors". The PSO algorithm rapidly iterates over these anchors, seeking the optimal 5-parameter vector that minimizes the mean squared error (MSE) against the known ideal dimensions of the 3D-printed calibration cuboid.</p>
-                                        </div>
-                                    </div>
-
-                                    <hr class="major" />
-
-									<h2>Geometric Validation & Final Results</h2>
-                                    
-                                    <p style="text-align: justify;">The calibrated framework successfully neutralized the complex mechanical tolerances of the DIY scanner setup. Qualitative evaluations confirmed the systematic elimination of structural skew and coning deformations, successfully recovering the orthogonal planar faces and parallel geometries of the targets.</p>
-
-                                    <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 2em; margin-bottom: 2em;">
-                                        <span class="image" style="flex: 1 1 45%; margin-bottom: 0; display: flex;">
-                                            <img src="imgs_laser/results_overview.jpg" alt="Qualitative Results showing Skew Elimination" style="width: 100%; height: 350px; object-fit: contain; border-radius: 0.3em; box-shadow: 0 4px 8px rgba(0,0,0,0.05);" />
-                                        </span>
-                                        <span class="image" style="flex: 1 1 35%; margin-bottom: 0; display: flex;">
-                                            <img src="imgs_laser/quantitative_res.jpg" alt="Quantitative Results on Cylinders" style="width: 100%; height: 350px; object-fit: contain; border-radius: 0.3em; box-shadow: 0 4px 8px rgba(0,0,0,0.05);" />
-                                        </span>
-                                    </div>
-
-                                    <p style="text-align: justify;">To quantitatively validate the system's precision, a multi-layer sliced geometric evaluation was performed on three standard PVC cylinders of known diameters. The results demonstrated that the software-driven calibration framework achieves industrial-grade, sub-millimeter volumetric accuracy, validating it as a highly accessible pathway for robust 3D digitization.</p>
-
-                                    <hr class="major" />
-
-                                    <h2>Multi-Pass Scanning via Inclined Plate Architecture</h2>
-                                    
-                                    <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 2em; margin-bottom: 2em;">
-                                        <div style="flex: 1 1 35%; min-width: 300px; order: 1;">
-                                            <p style="margin-bottom: 1em; text-align: justify;">Building upon the foundational kinematic framework, subsequent development focused on resolving geometric occlusions inherent to single-axis rotational scanners. Complex object topologies frequently suffer from line-of-sight shadowing during a standard 360-degree sweep, resulting in incomplete point cloud generation and missing structural data.</p>
-                                            <p style="margin-bottom: 0; text-align: justify;">To address this limitation, an automated multi-pass scanning strategy was implemented utilizing a custom inclined plate rotational mechanism. This configuration introduces a secondary rotational axis (&psi;), enabling the extraction of structural data from diverse vantage points. By systematically altering the object's orientation on the turntable, the system successfully bypasses optical occlusions to capture hidden geometries.</p>
-                                        </div>
-                                        <span class="image" style="flex: 1 1 45%; min-width: 250px; margin-bottom: 0; order: 2;">
-                                            <img src="imgs_laser/inc_config.jpg" alt="Inclined Plate Configuration" style="width: 100%; border-radius: 0.3em; box-shadow: 0 4px 8px rgba(0,0,0,0.05);" />
-                                        </span>
-                                    </div>
-
-                                    <p style="text-align: justify;">The multi-pass data acquisition process executes sequential scans at 90-degree increments (&psi; = 0&deg;, 90&deg;, 180&deg;, 270&deg;). An angle-aware point cloud registration algorithm precisely aligns these redundant datasets, effectively reconstructing complex, occluded topologies that would otherwise be lost to sensor shadowing.</p>
-
-                                    <span class="image main" style="margin-bottom: 2em;">
-                                        <img src="imgs_laser/inc_com_result.jpg" alt="Combined Multi-Pass Scan Results" style="width: 100%; border-radius: 0.3em; box-shadow: 0 4px 8px rgba(0,0,0,0.05);" />
-                                    </span>
-
-								</section>
-
+						<div class="project-split">
+							<div class="project-split-media">
+								<span class="image fit" style="margin-bottom: 0;">
+									<img src="imgs_laser/prototype.jpg" alt="Hardware Prototype" style="border-radius: 6px; box-shadow: 0 4px 8px rgba(0,0,0,0.05);" />
+								</span>
+							</div>
+							<div class="project-split-text">
+								<p>The optical acquisition unit pairs a 1-megapixel USB camera with a 5 mW (650 nm) continuous-wave line laser mounted in portrait orientation to maximize vertical scanning height.</p>
+								<p style="margin-bottom: 0;">The turntable is actuated by a geared stepper motor driven by a TMC2209 driver for low-vibration angular indexing. A 3D-printed cuboid primitive placed on the turntable serves as the reference target during calibration.</p>
+							</div>
 						</div>
-					</div>
 
-				<div id="sidebar">
-						<div class="inner">
+						<div class="project-split">
+							<div class="project-split-text">
+								<p>A dual-controller architecture coordinates acquisition and processing. A workstation PC executes point cloud triangulation, kinematic optimization, and multi-pass registration.</p>
+								<p style="margin-bottom: 0;">An Arduino Nano microcontroller parses serial commands from the PC to step the turntable and synchronize transistor switching of the line laser for differential frame capture.</p>
+							</div>
+							<div class="project-split-media">
+								<span class="image fit" style="margin-bottom: 0;">
+									<img src="imgs_laser/architecture.jpg" alt="Control Architecture" style="border-radius: 6px; box-shadow: 0 4px 8px rgba(0,0,0,0.05);" />
+								</span>
+							</div>
+						</div>
 
-							<section id="profile" style="text-align: center; padding: 0.5em 0 1em 0;">
-								<img src="images/ME.jpeg" alt="K.T.R.J. Weniwelkola" style="border-radius: 50%; width: 140px; height: 140px; object-fit: cover; display: block; margin: 0 auto 1.5em auto; border: 3px solid #f56a6a;" />
-								
-								<h2 style="font-size: 1.4em; margin-bottom: 0.2em; color: #3d4449;">K.T.R.J. Weniwelkola</h2>
-								<p style="font-size: 0.9em; line-height: 1.3; margin-bottom: 1em; font-weight: 600;">B.Sc. Eng (Hons) in Mechanical Engineering<br><span style="font-weight: 300; font-size: 0.9em;">Specialized in Mechatronics</span></p>
-								
-								<p style="font-size: 0.85em; line-height: 1.5; margin-bottom: 0em; text-align: left; border-bottom: 1px solid #efefef; padding-bottom: 1em;">
-									<strong>Email:</strong> K.T.R.J.w@uom.lk<br>
-									<strong>Phone:</strong> (+94) 772322298
-								</p>
-							
-								<div style="text-align: left; padding-top: 0.5em;">
-									<h3 style="font-size: 0.85em; text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 0.8em; color: #7f888f;">Projects</h3>
-									<ul style="list-style: none; padding-left: 0; line-height: 1.4;">
-										<li style="margin-bottom: 0.5em;"><a href="index.html#interdum" style="font-size: 0.8em; text-decoration: none; font-weight: 600; border-bottom: none;">• Vision-based redundant robotic manipulator for accessing confined spaces</a></li>
-										<li style="margin-bottom: 0.5em;"><a href="index.html#nulla" style="font-size: 0.8em; text-decoration: none; font-weight: 600; border-bottom: none;">• Automated Multi-Pass 3D Laser Scanning System</a></li>
-										<li style="margin-bottom: 0.5em;"><a href="index.html#tempus" style="font-size: 0.8em; text-decoration: none; font-weight: 600; border-bottom: none;">• Design and Development of Rail Mounted 5DOF Robot Arm for Storage</a></li>
-										<li style="margin-bottom: 0.5em;"><a href="index.html#sedetiam" style="font-size: 0.8em; text-decoration: none; font-weight: 600; border-bottom: none;">• Design and Simulation of a MEMS Based platform for Microscope</a></li>
-										<li style="margin-bottom: 0.5em;"><a href="index.html#feugiat" style="font-size: 0.8em; text-decoration: none; font-weight: 600; border-bottom: none;">• Smart Environment Monitoring Station</a></li>
-										<li style="margin-bottom: 1.5em;"><a href="index.html#amet" style="font-size: 0.8em; text-decoration: none; font-weight: 600; border-bottom: none;">• Development of a Smart Factory Automation System</a></li>
-										
-										<li><a href="index.html#publications" style="font-size: 0.85em; text-decoration: none; font-weight: 700; border-bottom: none; color: #f56a6a;">→ View Publications</a></li>
-									</ul>
+						<hr class="major" />
+
+						<h2>Differential Optical Capture &amp; Thresholding</h2>
+
+						<div class="project-split">
+							<div class="project-split-media">
+								<span class="image fit" style="margin-bottom: 0;">
+									<img src="imgs_laser/laser_threshold.jpg" alt="Differential Optical Capture" style="border-radius: 6px; box-shadow: 0 4px 8px rgba(0,0,0,0.05);" />
+								</span>
+							</div>
+							<div class="project-split-text">
+								<p style="margin-bottom: 0;">To suppress ambient illumination variations, the controller captures an ambient frame (laser off) and an active frame (laser on) at each angular increment. Pixel-wise subtraction followed by intensity thresholding isolates the 2D laser stripe profile across varying object surface textures.</p>
+							</div>
+						</div>
+
+						<hr class="major" />
+
+						<h2>Five-Parameter Kinematic Error Modeling</h2>
+
+						<div class="project-split">
+							<div class="project-split-text">
+								<p>Mapping 2D laser stripe pixels into 3D space requires transforming points from the camera coordinate frame into the rotating turntable frame.</p>
+								<p style="margin-bottom: 0;">The kinematic model parameterizes five extrinsic misalignment terms: lateral eccentricity (<i>X<sub>t</sub></i>), orthogonal depth offset (<i>Z<sub>t</sub></i>), laser triangulation yaw (<i>&alpha;<sub>l</sub></i>), camera pitch (<i>&beta;<sub>c</sub></i>), and laser plumb tilt (<i>&beta;<sub>l</sub></i>). These transformations correct coupled angular tilts and translational offsets across the full 360-degree sweep.</p>
+							</div>
+							<div class="project-split-media">
+								<span class="image fit" style="margin-bottom: 0;">
+									<img src="imgs_laser/parameters.jpg" alt="Kinematic Error Parameters" style="border-radius: 6px; box-shadow: 0 4px 8px rgba(0,0,0,0.05);" />
+								</span>
+							</div>
+						</div>
+
+						<hr class="major" />
+
+						<h2>Calibration via Particle Swarm Optimization (PSO)</h2>
+
+						<div class="project-split">
+							<div class="project-split-media">
+								<span class="image fit" style="margin-bottom: 0;">
+									<img src="imgs_laser/swarm_anchors.jpg" alt="Kinematic Anchors and Optimization" style="border-radius: 6px; box-shadow: 0 4px 8px rgba(0,0,0,0.05);" />
+								</span>
+							</div>
+							<div class="project-split-text">
+								<p>Because coupled rotational misalignment parameters create non-convex error landscapes that trap gradient-based solvers in local minima, Particle Swarm Optimization (PSO) is used for global parameter identification.</p>
+								<p style="margin-bottom: 0;">To reduce computational overhead, Statistical Outlier Removal (SOR) filters sensor noise and deterministic downsampling extracts approximately 200 sparse kinematic anchors. PSO optimizes the five-parameter vector against these anchors by minimizing the mean squared error relative to the known calibration cuboid dimensions.</p>
+							</div>
+						</div>
+
+						<hr class="major" />
+
+						<h2>Calibration Validation Results</h2>
+
+						<p>Qualitative inspection confirmed removal of structural skew and coning deformations, restoring orthogonal planar faces and parallel edges. Multi-layer sliced geometric evaluation on three standard PVC cylinders verified sub-millimeter dimensional accuracy.</p>
+
+						<div class="figure-grid-2">
+							<figure class="project-figure" style="margin-bottom: 0;">
+								<img src="imgs_laser/results_overview.jpg" alt="Qualitative Results showing Skew Elimination" style="height: 320px; object-fit: contain; background: #ffffff;" />
+								<figcaption>Qualitative comparison showing removal of skew and coning distortions after 5-parameter calibration.</figcaption>
+							</figure>
+							<figure class="project-figure" style="margin-bottom: 0;">
+								<img src="imgs_laser/quantitative_res.jpg" alt="Quantitative Results on Cylinders" style="height: 320px; object-fit: contain; background: #ffffff;" />
+								<figcaption>Quantitative multi-layer diameter validation across three reference PVC cylinders.</figcaption>
+							</figure>
+						</div>
+
+						<hr class="major" />
+
+						<h2>Multi-Pass Inclined Scanning Architecture (iMERS 2026)</h2>
+
+						<p>Single-axis horizontal turntables suffer from severe data voids when scanning non-convex components with undercuts, internal cavities, or steep curves due to both incident light occlusion (laser plane obstruction) and view occlusion (blocked camera line-of-sight). Rather than adding secondary motorized axes that introduce gear backlash, tolerance stacking, and joint compliance, we developed a single-actuator 4-pass inclined scanning architecture paired with a passive magnetic kinematic coupling.</p>
+
+						<h3>Inclined Platform &amp; Magnetic Kinematic Coupling</h3>
+
+						<p>A custom mounting fixture inclined at 30 degrees sits atop the primary motorized rotary actuator (<i>&theta;</i>-axis). A self-centering passive magnetic kinematic coupling allows repeatable manual indexing of the part across four discrete orthogonal orientations (<i>&psi;</i> = 0&deg;, 90&deg;, 180&deg;, and 270&deg;) while keeping the 1 MP camera and 5 mW line laser module static. Unlike a loose static wedge on a horizontal turntable, the magnetic coupling maintains a consistent nominal coordinate transformation across all four passes, limiting initial alignment error prior to fine registration.</p>
+
+						<div class="figure-grid-2">
+							<figure class="project-figure" style="margin-bottom: 0;">
+								<img src="imgs_laser/inc_config.jpg" alt="Multi-Pass Inclined Scanning Kinematic Configuration" style="object-fit: contain; background: #ffffff;" />
+								<figcaption>System configuration showing the primary turntable axis (<i>&theta;</i>), 30-degree inclined indexing axis (<i>&psi;</i>), static optical module, and 4-pass acquisition sequence.</figcaption>
+							</figure>
+							<figure class="project-figure" style="margin-bottom: 0;">
+								<img src="imgs_laser/multipass_hardware.jpg" alt="Hardware Prototype with 30-Degree Inclined Magnetic Kinematic Coupling" style="object-fit: contain; background: #ffffff;" />
+								<figcaption>Physical multi-pass scanner prototype showing the four indexed orientations (<i>&psi;</i> = 0&deg;, 90&deg;, 180&deg;, 270&deg;) and passive magnetic kinematic coupling interface.</figcaption>
+							</figure>
+						</div>
+
+						<h3>Simulation-Based Completeness Analysis</h3>
+
+						<div class="project-split">
+							<div class="project-split-media">
+								<figure class="project-figure" style="margin-bottom: 0;">
+									<img src="imgs_laser/multipass_sim.jpg" alt="Open3D Tensor RaycastingScene Occlusion Simulation" />
+									<figcaption>Open3D Tensor RaycastingScene simulation separating visible contours (red) from view occlusions (blue) during global point cloud accumulation.</figcaption>
+								</figure>
+							</div>
+							<div class="project-split-text">
+								<p>Prior to prototyping, a digital twin was implemented in Open3D (v0.18) using its Tensor-based <code>RaycastingScene</code> matching the physical scanner geometry (220 mm turntable distance, 25-degree triangulation angle, and 1-degree angular steps). Primary and secondary raycasting separated visible illuminated contours from view occlusions, rejecting returns with viewing incidence angles above 70 degrees to model grazing-angle degradation.</p>
+								<p style="margin-bottom: 0;">An inclination sweep across 15&deg;, 30&deg;, 45&deg;, and 60&deg; showed diminishing coverage gains beyond 45&deg;, leading to the 30-degree design choice to maximize geometric access with minimal gravity-induced imbalance.</p>
+							</div>
+						</div>
+
+						<div class="project-split">
+							<div class="project-split-text">
+								<p>Across 10 benchmark CAD models evaluated against 50,000 uniformly sampled ground-truth points (1.0 mm tolerance), the 4-pass 30-degree inclined sequence outperformed both a standard horizontal baseline and a static 30-degree pitched sensor setup on every geometry.</p>
+								<p style="margin-bottom: 0;">On organic meshes, completeness reached 85.97% on the Stanford Bunny (versus 75.66% horizontal and 72.97% pitched), 89.63% on Armadillo, and 87.79% on Happy Buddha, approaching the 88% to 90% plateau of active multi-DOF Next-Best-View systems using a single actuator. On occlusion-heavy industrial fittings, coverage increased from 50.22% to 82.95% on Mixer Propellers, 56.04% to 73.42% on the Bevel Gear, 41.92% to 57.62% on the Flow Manifold, and 41.92% to 56.30% on the Pipe Cross.</p>
+							</div>
+							<div class="project-split-media">
+								<figure class="project-figure" style="margin-bottom: 0;">
+									<img src="imgs_laser/horiz_pitch_4pass_comp.jpg" alt="Simulation Completeness Comparison Across Horizontal, Pitched, and 4-Pass Inclined Configurations" />
+									<figcaption>Simulated volumetric completeness comparison across horizontal, static 30-degree pitched sensor, and 4-pass 30-degree inclined configurations over 10 CAD benchmark models.</figcaption>
+								</figure>
+							</div>
+						</div>
+
+						<h3>Multi-Segment Extraction &amp; Constrained Registration Pipeline</h3>
+
+						<div class="project-split">
+							<div class="project-split-media">
+								<figure class="project-figure" style="margin-bottom: 0;">
+									<img src="imgs_laser/multipass_pipeline.jpg" alt="Multi-Pass Processing and Kinematically Constrained 6-DOF ICP Registration Pipeline" />
+									<figcaption>Multi-pass processing and registration workflow showing raw point clouds at four orientations, per-scan filtering, feature segmentation, 2D radial projection, localized 3D axis extraction, and constrained global fusion.</figcaption>
+								</figure>
+							</div>
+							<div class="project-split-text">
+								<p>To reconstruct discontinuous surface boundaries caused by overhangs and tubular junctions, a multi-segment laser extraction pipeline independently isolates and triangulates fragmented stripe profiles. Each scan undergoes spatial filtering, geometric feature segmentation, 2D radial projection, and localized 3D coordinate axis extraction.</p>
+								<p style="margin-bottom: 0;">Because symmetric parts lack distinct geometric landmarks that standard Iterative Closest Point (ICP) requires, individual passes are first coarsely aligned using extracted planar normals and the predetermined indexing angles (<i>&psi;</i> = 0&deg;, 90&deg;, 180&deg;, 270&deg;). A clamped 6-DOF ICP refinement stage bounded to allowable kinematic tolerances then fuses the multi-view clouds without slipping into symmetry-induced local minima.</p>
+							</div>
+						</div>
+
+						<h3>Quantitative Metrological Coverage Analysis (0.5 mm Voxel Resolution)</h3>
+
+						<div class="project-split">
+							<div class="project-split-text">
+								<p>Following reference stepped-cylinder validation confirming sub-millimeter dimensional fidelity without noticeable inter-pass drift, volumetric coverage was evaluated experimentally against a standard single-pass horizontal baseline on two occlusion-prone PVC components: a discontinuous hollow T-joint and a continuous asymmetric elbow fitting. Both aligned point clouds were downsampled onto a uniform 0.5 mm voxel grid, with total point yield increase computed relative to the horizontal baseline voxel count and unique surface regions identified using a 2.5 mm bidirectional nearest-neighbor distance threshold.</p>
+								<p>On the hollow PVC T-joint, the standard horizontal scan suffered from pronounced incident and view occlusions across top-facing surfaces and internal junctions. The 4-pass inclined sequence delivered a <strong>+61.1%</strong> increase in total point yield over the horizontal baseline, with <strong>30.9%</strong> of the final 4-pass model consisting of newly recovered geometry unique to the multi-pass scan, compared to <strong>8.6%</strong> unique to the horizontal baseline.</p>
+								<p style="margin-bottom: 0;">On the continuous asymmetric PVC elbow fitting, grazing horizontal laser incidence produced degraded surface returns and floating spatial artifacts along steep internal curves. The 4-pass inclined architecture achieved a <strong>+44.3%</strong> total yield increase, with <strong>20.4%</strong> of the final model representing uniquely recovered occluded geometry, compared to <strong>7.4%</strong> unique to the horizontal baseline. Because the 2.5 mm bidirectional proximity threshold classifies fine inter-stripe infill in shared regions as overlap, these overall yield gains (+61.1% and +44.3%) capture both newly uncovered occluded surfaces and denser local surface filling across shared geometry.</p>
+							</div>
+							<div class="project-split-media">
+								<figure class="project-figure" style="margin-bottom: 0;">
+									<img src="imgs_laser/pipe_joint_results.jpg" alt="Metrological Coverage Comparison on PVC T-Joint and Elbow Fitting" />
+									<figcaption>Metrological coverage comparison at 0.5 mm voxel resolution on a hollow PVC T-joint (+61.1% yield, 30.9% unique to 4-pass, 8.6% unique to horizontal) and an asymmetric PVC elbow fitting (+44.3% yield, 20.4% unique to 4-pass, 7.4% unique to horizontal), highlighting shared overlap (gray), 4-pass unique geometry (red), and baseline-only regions (blue).</figcaption>
+								</figure>
+							</div>
+						</div>
+
+					</section>
+
+					<!-- Related Publications -->
+					<section id="related-publications">
+						<header class="major">
+							<h2>Related Publications</h2>
+						</header>
+
+						<div class="pub-list">
+
+							<article class="pub-card">
+								<div class="pub-figure">
+									<img src="images/publications/pub_calibration.jpg" alt="Five-Parameter Kinematic Calibration IEEE MERCon 2026 Figure" loading="lazy" />
 								</div>
-							</section>
+								<div class="pub-content">
+									<h3>Five-Parameter Kinematic Calibration for Low-Cost Rotational 3D Scanners via Meta-Heuristic Optimization</h3>
+									<p class="pub-authors"><strong>K.T.R.J. Weniwelkola</strong>, K.A.K. Gayan, P.K.V. De Silva, Y.W.R. Amarasinghe, W.A.D.M. Jayathilaka, and H.A.G.C. Premachandra</p>
+									<p class="pub-venue"><em>2026 Moratuwa Engineering Research Conference (MERCon)</em>, Moratuwa, Sri Lanka, Aug. 2026 <span class="pub-status-badge">Published</span></p>
+									<p class="pub-takeaway">Establishes the five-parameter extrinsic misalignment model and PSO kinematic anchor calibration pipeline achieving sub-millimeter precision.</p>
+									<div class="pub-actions">
+										<a href="assets/docs/Papers/IEEE_MERCon_2026_Calibration.pdf" target="_blank" rel="noopener" class="button primary small" data-pdf-btn="true">View PDF</a>
+										<a href="https://doi.org/10.1109/MERCon71835.2026.11691391" target="_blank" rel="noopener" class="button small">Show Publication</a>
+									</div>
+								</div>
+							</article>
 
-							<footer id="footer">
-									<p class="copyright">&copy; K.T.R.J. Weniwelkola. All rights reserved. Design: <a href="https://html5up.net">HTML5 UP</a>.</p>
-							</footer>
+							<article class="pub-card">
+								<div class="pub-figure">
+									<img src="images/publications/pub_multipass.jpg" alt="Multi-Pass Inclined Scanning Architecture iMERS 2026 Figure" loading="lazy" />
+								</div>
+								<div class="pub-content">
+									<h3>Magnetically Coupled Multi-Pass Inclined Scanning Architecture for Minimizing Occlusions in Single-Axis 3D Laser Scanners</h3>
+									<p class="pub-authors"><strong>K.T.R.J. Weniwelkola</strong>, K.A.K. Gayan, Y.W.R. Amarasinghe, W.A.D.M. Jayathilaka, and H.A.G.C. Premachandra</p>
+									<p class="pub-venue"><em>International Mechanical Engineering Research Symposium (iMERS 2026)</em> <span class="pub-status-badge">Accepted</span></p>
+									<p class="pub-takeaway">Introduces the 30-degree inclined passive magnetic coupling, raycasting completeness study, and constrained 6-DOF ICP multi-pass reconstruction.</p>
+									<div class="pub-actions">
+										<a href="assets/docs/Papers/iMERS_2026_MultiPass_Scanner.pdf" target="_blank" rel="noopener" class="button primary small" data-pdf-btn="true">View PDF</a>
+									</div>
+								</div>
+							</article>
 
 						</div>
-					</div>
+					</section>
 
+				</div>
 			</div>
 
-		<script src="assets/js/jquery.min.js"></script>
-			<script src="assets/js/browser.min.js"></script>
-			<script src="assets/js/breakpoints.min.js"></script>
-			<script src="assets/js/util.js"></script>
-			<script src="assets/js/main.js"></script>
+			<!-- Shared Left Sidebar (Populated centrally by assets/js/portfolio.js) -->
+			<div id="sidebar"></div>
+
+		</div>
+
+		<!-- Scripts -->
+		<!-- <script src="assets/js/jquery.min.js"></script>
+		<script src="assets/js/browser.min.js"></script>
+		<script src="assets/js/breakpoints.min.js"></script>
+		<script src="assets/js/util.js"></script> -->
+		<script src="assets/js/main.js"></script>
+		<script src="assets/js/portfolio.js"></script>
 
 	</body>
 </html>
