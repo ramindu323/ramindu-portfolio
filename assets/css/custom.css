@@ -1405,3 +1405,16 @@ body {
 .pub-authors {
   font-size: 0.76rem; /* Was 0.83rem */
 }
+
+.pub-award-badge {
+	display: inline-block;
+	padding: 0.14rem 0.55rem;
+	margin-left: 0.35rem;
+	font-size: 0.78rem;
+	font-weight: 600;
+	border-radius: 999px;
+	background-color: #fef3c7;
+	color: #92400e;
+	border: 1px solid #f59e0b;
+	vertical-align: middle;
+}
